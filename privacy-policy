@@ -1,1374 +1,784 @@
 ENGLISH
-
 Privacy Policy — Scholara
-Last updated: [28/11/2026]
-
-Scholara (the "App") is a mobile study companion for Android and iOS, operated by [chetin] This policy explains what information is processed when you use the App, how it is used, and your choices.
-
+Last updated on 7 December 2026
+Scholara (the "App") is a mobile study companion for Android and iOS, operated by chetin. This policy explains what information is processed when you use the App, how it is used, and your choices.
 Quick summary
 Your schoolwork stays on your device. Notes, flashcards, chats, PDFs and photos are stored and processed locally. We run no servers that receive your content.
 The AI tutor runs on your phone. Questions and photos are analyzed by an on-device model and are never uploaded to us or to any AI cloud service.
 No accounts. We do not ask for your name, email, or payment details.
 Ads keep the App free. We use Unity LevelPlay mediation; ad partners receive limited device and ad-interaction data as described in Section 3. Personalized ads are shown only where you have given consent.
 You stay in control. Privacy choices can be revisited anytime in the App under Settings → Privacy Choices.
-
 1. Information we process
 1.1 Content you create (on-device only). Notes, formula sheets, flashcards, quiz and challenge results, chat conversations with the on-device AI, imported PDFs, scanned homework images, study-timer and progress records. These are kept in the App's private storage on your device and are not transmitted to us.
-
 1.2 Photos and documents. Camera and photo-library access is used only to import homework pages you choose. Text extraction and explanations are performed by an on-device machine-learning model; images and extracted text do not leave your device.
-
-**1.3 AI model download. To enable AI features, the App downloads a machine-learning model once from [MODEL HOST, e.g. "our hosting provider / Hugging Face"]. During this download the host processes standard technical logs (IP address, device/OS type, timestamp). No user content is included.
-
+1.3 AI model download. When you choose to download the AI tutor's model, Scholara downloads Qwen2-VL-2B-Instruct from Hugging Face. After the download, the model runs on your device and works offline. To deliver the file, Hugging Face may process your IP address, information about your device and operating system, and the time of the download. Your homework questions, photos and the tutor's answers stay on your device.
 1.4 Identifiers we create. A random, install-level identifier (not linked to any name, email or content) is generated and stored on your device. It is used for ad-mediation operations and to validate rewarded-ad completions.
-
-1.5 Information collected by advertising SDKs. Device model, OS version, IP address (used for approximate location), advertising identifiers (Google Advertising ID on Android; Apple IDFA on iOS only with your App Tracking Tracking-transparency permission), ad interactions (impressions, clicks, rewards) and diagnostics. See Section 3.
-
+1.5 Information collected by advertising SDKs. Device model, OS version, IP address (used for approximate location), advertising identifiers (Google Advertising ID on Android; Apple IDFA on iOS only with your App Tracking Transparency permission), ad interactions (impressions, clicks, rewards) and diagnostics. See Section 3.
 1.6 Consent and settings data. Your privacy choices (e.g., GDPR consent status, tracking permission) are stored locally so the App can honor them.
-
-We do not collect: names, email addresses, phone numbers, payment data, precise GPS location, contacts, or health data.
-
+You can use the study features without giving us your name, email address, phone number or payment details. The app does not collect your precise GPS location, contacts or health data. If you email us, we receive your email address and whatever you choose to send so we can reply.
 2. How information is used
 To provide the App's features, fully offline where possible.
 To schedule the local reminders and timer notifications you enable.
 To display ads, enforce frequency caps, validate rewards and measure ad performance in aggregated form.
 To respect and record your consent choices as required by law.
-
 3. Ads and third-party services
-The App integrates the following third-party SDKs, which act as independent data controllers for their own processing:
-
+Scholara uses the following advertising tools, Apple frameworks and model download host. Advertising providers act as independent data controllers for the processing they carry out for their own purposes.
 Unity LevelPlay mediation (Unity / ironSource) — serves interstitial, rewarded and banner ads and collects the data described in 1.5. Policy: https://unity.com/legal/privacy-policy
 UnityAds adapter (Unity Technologies) — ad network within LevelPlay. Policy: https://unity.com/legal/privacy-policy
 Google Mobile Ads (AdMob) adapter and Google User Messaging Platform (UMP) (iOS build) — ad delivery and the EEA/UK consent form. Policy: https://policies.google.com/privacy
 Apple SKAdNetwork / AdServices (iOS) — privacy-preserving, aggregated ad attribution; no user-level data is shared with us.
-[MODEL HOST] — hosts the on-device AI model file for download. Policy: [LINK]
-
+Hugging Face hosts the model files. Its privacy policy explains how it handles download requests. https://huggingface.co/privacy
+Qwen publishes Qwen2-VL-2B-Instruct under the Apache License, Version 2.0. Copyright 2024 Alibaba Cloud. https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct/blob/main/LICENSE
 Ad partners may share data with their own downstream networks; a current list is available in Unity's privacy documentation. We do not integrate third-party analytics or crash-reporting SDKs that profile users.
-
 4. Consent and your choices
+When you first open Scholara, you can read this policy before accepting it. Advertising consent and iOS tracking permission are separate choices.
 EEA / UK / CH: before personalized advertising, a Google UMP consent form is shown. You can withdraw or change consent anytime via Settings → Privacy Choices.
 iOS: tracking requires your permission via the App Tracking Transparency prompt. If denied, only contextual ads are served.
 Android: you can opt out of ads personalization and reset your advertising ID in system settings.
 Rewarded ads are always optional; core features never require watching an ad.
 Notifications can be disabled in the App or in system settings.
-
 5. Children
 The App is intended for students aged 13 and above and general users. It is not directed to children under 13, and we do not knowingly collect personal information from them. If you believe a child under 13 has provided personal information (for example through an ad partner), contact us and we will assist with deletion.
-
 6. Data retention and deletion
 Your content remains on your device until you delete it in the App or uninstall the App. Uninstalling removes all local data, including the install identifier, consent records and the downloaded AI model. Because no copies exist on our servers, we cannot retrieve, restore or delete your content remotely — please manage it from the device. Ad partners retain data according to their own policies.
-
 7. Your legal rights
 GDPR (EEA/UK): access, rectification, erasure, restriction, portability, objection, and withdrawal of consent. Since content never leaves your device, most rights are exercised directly in the App; for data held by ad partners we will help you route your request.
 CCPA/CPRA (California): right to know and delete; right to opt out of "sale" or "sharing". We do not sell personal information; disclosure of ad identifiers to ad platforms may constitute "sharing" — you can opt out via the choices in Section 4.
-Requests are answered free of charge, typically within one month. Contact: [EMAIL].
-
+Requests are answered free of charge, typically within one month. Contact: chateengamedev@gmail.com.
 8. International transfers
 Your content is processed on your device only. Ad partners and the model host may process technical data in the United States or other countries, under safeguards described in their privacy policies (e.g., standard contractual clauses).
-
 9. Security
 Content is kept in the App's sandboxed private storage; network transfers (model download, ads, consent forms) use TLS. There are no passwords or accounts that could be breached on our side.
-
 10. Changes to this policy
 We may update this policy. The new version will be posted on this page with an updated date; material changes will be highlighted in the App. Continued use after changes constitutes acceptance.
-
 11. Contact
-[chetin] · [36001 / iraq] · [CHATEENGAMEDEV@gmail.com] · [https://github.com/cxm6/Scholara-privacy-policy] For ad-privacy matters you may also contact Unity via https://unity.com/legal/privacy-policy.
-
+chetin · 36001, Iraq · chateengamedev@gmail.com · https://github.com/cxm6/Scholara-privacy-policy/blob/main/privacy-policy
+For ad-privacy matters you may also contact Unity via https://unity.com/legal/privacy-policy.
 Turkish · Türkçe
-
 Scholara Gizlilik Politikası
-
-Son güncelleme: 28/11/2026
-
-Scholara (“Uygulama”), [chetin] tarafından işletilen, Android ve iOS için bir ders çalışma yardımcısıdır. Bu politika, Uygulamayı kullandığınızda hangi bilgilerin işlendiğini, bunların nasıl kullanıldığını ve hangi seçeneklere sahip olduğunuzu açıklar.
-
+Son güncelleme: 7 Aralık 2026
+Scholara (“Uygulama”), chetin tarafından işletilen, Android ve iOS için bir ders çalışma yardımcısıdır. Bu politika, Uygulamayı kullandığınızda hangi bilgilerin işlendiğini, bunların nasıl kullanıldığını ve hangi seçeneklere sahip olduğunuzu açıklar.
 Kısa özet
-
 Ders çalışmalarınız cihazınızda kalır. Notlar, bilgi kartları, sohbetler, PDF’ler ve fotoğraflar yerel olarak saklanır ve işlenir. İçeriğinizi alan herhangi bir sunucu işletmiyoruz.
-
 Yapay zekâ öğretmeni telefonunuzda çalışır. Sorular ve fotoğraflar cihazdaki bir model tarafından analiz edilir ve hiçbir zaman bize veya herhangi bir bulut tabanlı yapay zekâ hizmetine yüklenmez.
-
 Hesap açılmaz. Adınızı, e-posta adresinizi veya ödeme bilgilerinizi istemeyiz.
-
 Reklamlar sayesinde Uygulama ücretsizdir. Unity LevelPlay reklam aracılığı hizmetini kullanırız. Reklam ortakları, Bölüm 3’te açıklandığı üzere sınırlı cihaz ve reklam etkileşimi verileri alır. Kişiselleştirilmiş reklamlar yalnızca onay verdiğiniz durumlarda gösterilir.
-
 Tercihleriniz sizin kontrolünüzdedir. Uygulamada Ayarlar → Gizlilik Tercihleri bölümünden tercihlerinizi istediğiniz zaman gözden geçirebilirsiniz.
-
 1. İşlediğimiz bilgiler
-
 1.1 Oluşturduğunuz içerik (yalnızca cihazda). Notlar, formül sayfaları, bilgi kartları, sınav ve görev sonuçları, cihazdaki yapay zekâ ile sohbetler, içe aktarılan PDF’ler, taranan ödev görüntüleri, çalışma zamanlayıcısı ve ilerleme kayıtları cihazınızda Uygulamanın özel depolama alanında tutulur ve bize iletilmez.
-
 1.2 Fotoğraflar ve belgeler. Kamera ve fotoğraf arşivine erişim yalnızca seçtiğiniz ödev sayfalarını içe aktarmak için kullanılır. Metni çıkaran ve açıklamaları üreten makine öğrenimi modeli cihazınızda çalışır. Görüntüler ve çıkarılan metin cihazınızdan ayrılmaz.
-
-1.3 Yapay zekâ modelinin indirilmesi. Uygulama, yapay zekâ özelliklerini etkinleştirmek için [MODEL HOST, ör. “barındırma sağlayıcımız / Hugging Face”] üzerinden bir defaya mahsus bir makine öğrenimi modeli indirir. Bu sırada sağlayıcı standart teknik kayıtları (IP adresi, cihaz/işletim sistemi türü, zaman damgası) işler. Bunlara kullanıcı içeriği dahil değildir.
-
+1.3 Yapay zekâ modelinin indirilmesi. Yapay zekâ öğretmeninin modelini indirmeyi seçtiğinizde Scholara, Qwen2-VL-2B-Instruct modelini Hugging Face üzerinden indirir. İndirme tamamlandıktan sonra model cihazınızda çevrimdışı da çalışır. Hugging Face, dosyayı iletmek için IP adresinizi, cihazınız ve işletim sisteminizle ilgili bilgileri ve indirme zamanını işleyebilir. Ödev sorularınız, fotoğraflarınız ve öğretmenin yanıtları cihazınızda kalır.
 1.4 Oluşturduğumuz tanımlayıcılar. Cihazınızda her kurulum için ad, e-posta adresi veya içerikle ilişkilendirilmeyen rastgele bir tanımlayıcı oluşturulur ve saklanır. Reklam aracılığı işlemlerinde ve ödüllü reklamların tamamlandığını doğrulamak için kullanılır.
-
 1.5 Reklam SDK’larının topladığı bilgiler. Cihaz modeli, işletim sistemi sürümü, IP adresi (yaklaşık konumu belirlemek için), reklam tanımlayıcıları (Android’de Google Advertising ID, iOS’ta yalnızca App Tracking Transparency kapsamında izin vermeniz hâlinde Apple IDFA), reklam etkileşimleri (gösterimler, tıklamalar, ödüller) ve tanılama verileri. Bkz. Bölüm 3.
-
 1.6 Onay ve ayar verileri. Uygulamanın gizlilik tercihlerinize uyması için bunlar (ör. GDPR kapsamındaki onay durumunuz, takip izniniz) cihazınızda saklanır.
-
-Ad, e-posta adresi, telefon numarası, ödeme verileri, kesin GPS konumu, kişi listesi veya sağlık verileri toplamayız.
-
+Çalışma özelliklerini kullanmak için bize adınızı, e-posta adresinizi, telefon numaranızı veya ödeme bilgilerinizi vermeniz gerekmez. Uygulama kesin GPS konumunuzu, kişilerinizi veya sağlık verilerinizi toplamaz. Bize e-posta gönderirseniz yanıt verebilmemiz için e-posta adresinizi ve paylaşmayı seçtiğiniz bilgileri alırız.
 2. Bilgileri nasıl kullanırız?
-
 Mümkün olduğunda tamamen çevrimdışı olarak Uygulamanın özelliklerini sunmak için.
-
 Etkinleştirdiğiniz yerel hatırlatıcıları ve zamanlayıcı bildirimlerini planlamak için.
-
 Reklam göstermek, gösterim sıklığını sınırlamak, ödülleri doğrulamak ve reklam performansını toplu olarak ölçmek için.
-
 Onay tercihlerinize uymak ve bunları yasaların gerektirdiği şekilde kaydetmek için.
-
 3. Reklamlar ve üçüncü taraf hizmetleri
-
-Uygulama aşağıdaki üçüncü taraf SDK’larını kullanır. İlgili sağlayıcılar kendi veri işleme faaliyetleri için bağımsız veri sorumlusu olarak hareket eder.
-
+Scholara aşağıdaki reklam araçlarını, Apple yazılım çerçevelerini ve model dosyalarını sunan barındırma hizmetini kullanır. Reklam sağlayıcıları, kendi amaçları doğrultusunda işledikleri veriler için bağımsız veri sorumlusu olarak hareket eder.
 Unity LevelPlay reklam aracılığı (Unity / ironSource) geçiş reklamları, ödüllü reklamlar ve banner reklamlar gösterir ve 1.5’te açıklanan verileri toplar. Politika: https://unity.com/legal/privacy-policy
-
 UnityAds bağdaştırıcısı (Unity Technologies), LevelPlay içindeki bir reklam ağıdır. Politika: https://unity.com/legal/privacy-policy
-
 Google Mobile Ads (AdMob) bağdaştırıcısı ve Google User Messaging Platform (UMP) (iOS sürümü), reklam sunumunu ve AEA/Birleşik Krallık için onay formunu sağlar. Politika: https://policies.google.com/privacy
-
 Apple SKAdNetwork / AdServices (iOS), gizliliği koruyarak reklam sonuçlarını toplu olarak ilgili reklamlara atfeder. Bizimle kullanıcı düzeyinde veri paylaşılmaz.
-
-[MODEL HOST], cihazda çalışan yapay zekâ modelinin indirilebilir dosyasını barındırır. Politika: [LINK]
-
+Model dosyalarını Hugging Face barındırır. Hugging Face'in indirme isteklerini nasıl işlediği gizlilik politikasında açıklanır. https://huggingface.co/privacy
+Qwen, Qwen2-VL-2B-Instruct modelini Apache Lisansı 2.0 kapsamında yayımlar. Copyright 2024 Alibaba Cloud. https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct/blob/main/LICENSE
 Reklam ortakları kendi dağıtım ağlarıyla veri paylaşabilir. Güncel liste Unity’nin gizlilik belgelerinde yer alır. Kullanıcıların profilini çıkaran üçüncü taraf analiz veya çökme raporlama SDK’ları kullanmayız.
-
 4. Onay ve tercihleriniz
-
+Scholara'yı ilk açtığınızda bu politikayı kabul etmeden önce okuyabilirsiniz. Reklam onayı ve iOS takip izni ayrı tercihlerdir.
 AEA / Birleşik Krallık / İsviçre: Kişiselleştirilmiş reklam gösterilmeden önce Google UMP onay formu sunulur. Ayarlar → Gizlilik Tercihleri üzerinden onayınızı istediğiniz zaman değiştirebilir veya geri çekebilirsiniz.
-
 iOS: Takip için App Tracking Transparency istemi aracılığıyla izin vermeniz gerekir. İzin vermezseniz yalnızca bağlamsal reklamlar gösterilir.
-
 Android: Sistem ayarlarından reklam kişiselleştirmesini devre dışı bırakabilir ve reklam kimliğinizi sıfırlayabilirsiniz.
-
 Ödüllü reklamlar her zaman isteğe bağlıdır. Temel özellikleri kullanmak için hiçbir zaman reklam izlemeniz gerekmez.
-
 Bildirimleri Uygulamada veya sistem ayarlarında kapatabilirsiniz.
-
 5. Çocuklar
-
 Uygulama 13 yaş ve üzeri öğrenciler ile genel kullanıcılara yöneliktir. 13 yaşından küçük çocukları hedeflemez ve onlardan bilerek kişisel bilgi toplamayız. 13 yaşından küçük bir çocuğun (örneğin bir reklam ortağı aracılığıyla) kişisel bilgi verdiğini düşünüyorsanız bize ulaşın. Bu bilgilerin silinmesine yardımcı oluruz.
-
 6. Verilerin saklanması ve silinmesi
-
 İçeriğiniz, siz Uygulamada silene veya Uygulamayı kaldırana kadar cihazınızda kalır. Uygulamayı kaldırmak kurulum tanımlayıcısı, onay kayıtları ve indirilen yapay zekâ modeli dahil tüm yerel verileri siler. Sunucularımızda kopyası bulunmadığından içeriğinize uzaktan erişemez, içeriği geri yükleyemez veya silemeyiz. Lütfen içeriğinizi cihazınızdan yönetin. Reklam ortakları verileri kendi politikaları uyarınca saklar.
-
 7. Yasal haklarınız
-
 GDPR (AEA/Birleşik Krallık): Erişim, düzeltme, silme, işlemeyi kısıtlama, veri taşınabilirliği, itiraz ve onayı geri çekme hakları. İçerik cihazınızdan hiç ayrılmadığı için çoğu hakkınızı doğrudan Uygulamada kullanabilirsiniz. Reklam ortaklarının elindeki veriler için talebinizi ilgili tarafa iletmenize yardımcı oluruz.
-
 CCPA/CPRA (Kaliforniya): Bilgi edinme ve silme ile “satışı” veya “paylaşımı” reddetme hakları. Kişisel bilgileri satmayız. Reklam tanımlayıcılarının reklam platformlarına açıklanması “paylaşım” sayılabilir. Bölüm 4’teki seçenekleri kullanarak bunu reddedebilirsiniz.
-
-Talepleri ücretsiz olarak, genellikle bir ay içinde yanıtlarız. İletişim: [EMAIL].
-
+Talepleri ücretsiz olarak, genellikle bir ay içinde yanıtlarız. İletişim: chateengamedev@gmail.com.
 8. Uluslararası aktarımlar
-
 İçeriğiniz yalnızca cihazınızda işlenir. Reklam ortakları ve model barındırma sağlayıcısı, teknik verileri kendi gizlilik politikalarında açıklanan güvenceler (ör. standart sözleşme maddeleri) kapsamında Amerika Birleşik Devletleri’nde veya başka ülkelerde işleyebilir.
-
 9. Güvenlik
-
 İçerik, Uygulamanın yalıtılmış özel depolama alanında tutulur. Ağ aktarımlarında (model indirme, reklamlar, onay formları) TLS kullanılır. Bizim tarafımızda güvenliği ihlal edilebilecek parola veya hesap bulunmaz.
-
 10. Bu politikadaki değişiklikler
-
 Bu politikayı güncelleyebiliriz. Yeni sürüm, güncellenmiş tarihiyle bu sayfada yayımlanır. Önemli değişiklikler Uygulamada vurgulanır. Değişikliklerden sonra kullanıma devam etmeniz bunları kabul ettiğiniz anlamına gelir.
-
 11. İletişim
-
-[chetin] · [36001 / iraq] · [CHATEENGAMEDEV@gmail.com] · [https://github.com/cxm6/Scholara-privacy-policy]
-
+chetin · 36001, Iraq · chateengamedev@gmail.com · https://github.com/cxm6/Scholara-privacy-policy/blob/main/privacy-policy
 Reklam gizliliğiyle ilgili konularda https://unity.com/legal/privacy-policy üzerinden Unity ile de iletişime geçebilirsiniz.
-
 Arabic · العربية
-
 سياسة الخصوصية لتطبيق Scholara
-
-آخر تحديث: 28/11/2026
-
-Scholara («التطبيق») هو مساعد للدراسة على أجهزة Android وiOS، وتديره [chetin]. توضح هذه السياسة ما يُعالَج من معلومات عند استخدامك التطبيق، وكيف تُستخدم تلك المعلومات، وما الخيارات المتاحة لك.
-
+آخر تحديث: 7 ديسمبر 2026
+Scholara («التطبيق») هو مساعد للدراسة على أجهزة Android وiOS، وتديره chetin. توضح هذه السياسة ما يُعالَج من معلومات عند استخدامك التطبيق، وكيف تُستخدم تلك المعلومات، وما الخيارات المتاحة لك.
 ملخص موجز
-
-تبقى أعمالك الدراسية على جهازك. تُخزَّن الملاحظات وبطاقات المراجعة والمحادثات وملفات PDF والصور وتُعالَج محليًا. ولا نشغّل أي خادم يتلقى محتواك.
-
+تبقى أعمالك الدراسية على جهازك. تُخزَّن الملاحظات وبطاقات المراجعة والمحادثات وملفات PDF والصور وتُعالَج محليًا. ولا نشغّل أي خادم يتلقى محتواك.
 يعمل مدرّس الذكاء الاصطناعي على هاتفك. يحلّل نموذج على الجهاز أسئلتك وصورك، ولا تُرفَع مطلقًا إلينا أو إلى أي خدمة ذكاء اصطناعي سحابية.
-
 لا توجد حسابات. ولا نطلب اسمك أو بريدك الإلكتروني أو بيانات الدفع.
-
 تتيح لنا الإعلانات تقديم التطبيق مجانًا. نستخدم خدمة Unity LevelPlay للوساطة الإعلانية. ويتلقى شركاء الإعلانات بيانات محدودة عن الجهاز والتفاعل مع الإعلانات كما هو موضح في القسم 3. ولا تُعرض الإعلانات المخصّصة إلا إذا منحت موافقتك.
-
 يمكنك مراجعة خياراتك في أي وقت من خلال «الإعدادات» ثم «خيارات الخصوصية» في التطبيق.
-
 1. المعلومات التي نعالجها
-
 1.1 المحتوى الذي تنشئه (على الجهاز فقط). يشمل الملاحظات وأوراق الصيغ وبطاقات المراجعة ونتائج الاختبارات والتحديات ومحادثاتك مع الذكاء الاصطناعي على الجهاز وملفات PDF المستوردة وصور الواجبات الممسوحة ضوئيًا وسجلات مؤقّت الدراسة والتقدّم. يُحفَظ ذلك في مساحة التخزين الخاصة بالتطبيق على جهازك ولا يُرسَل إلينا.
-
 1.2 الصور والمستندات. لا يُستخدَم الوصول إلى الكاميرا ومكتبة الصور إلا لاستيراد صفحات الواجبات التي تختارها. يتولى نموذج تعلّم آلي على الجهاز استخراج النصوص وتقديم الشروح. ولا تغادر الصور والنصوص المستخرجة جهازك.
-
-1.3 تنزيل نموذج الذكاء الاصطناعي. لتفعيل ميزات الذكاء الاصطناعي، ينزّل التطبيق نموذج تعلّم آلي مرة واحدة من [MODEL HOST، مثل «مزود الاستضافة لدينا / Hugging Face»]. أثناء التنزيل، يعالج المضيف السجلات التقنية المعتادة (عنوان IP ونوع الجهاز أو نظام التشغيل والطابع الزمني). ولا تتضمن هذه السجلات أي محتوى للمستخدم.
-
-1.4 المعرّفات التي ننشئها. يُنشأ على جهازك معرّف عشوائي خاص بكل تثبيت ويُخزَّن عليه. ولا يرتبط بأي اسم أو بريد إلكتروني أو محتوى. يُستخدَم في عمليات الوساطة الإعلانية وللتحقق من إكمال مشاهدة الإعلانات التي تمنح مكافآت.
-
+1.3 تنزيل نموذج الذكاء الاصطناعي. عندما تختار تنزيل نموذج مدرّس الذكاء الاصطناعي، ينزّل تطبيق Scholara نموذج Qwen2-VL-2B-Instruct من Hugging Face. بعد اكتمال التنزيل، يعمل النموذج على جهازك حتى دون اتصال بالإنترنت. ولإرسال الملف، قد تعالج Hugging Face عنوان IP الخاص بك ومعلومات عن جهازك ونظام تشغيله ووقت التنزيل. تبقى أسئلة واجباتك وصورك وإجابات المدرّس على جهازك.
+1.4 المعرّفات التي ننشئها. يُنشأ على جهازك معرّف عشوائي خاص بكل تثبيت ويُخزَّن عليه. ولا يرتبط بأي اسم أو بريد إلكتروني أو محتوى. يُستخدَم في عمليات الوساطة الإعلانية وللتحقق من إكمال مشاهدة الإعلانات التي تمنح مكافآت.
 1.5 المعلومات التي تجمعها حِزم تطوير برمجيات الإعلانات. تشمل طراز الجهاز وإصدار نظام التشغيل وعنوان IP (لتقدير الموقع التقريبي) ومعرّفات الإعلانات (معرّف Google الإعلاني على Android، ومعرّف Apple المعروف باسم IDFA على iOS فقط إذا منحت الإذن عبر ميزة شفافية تتبّع التطبيقات)، والتفاعلات مع الإعلانات (مرات الظهور والنقرات والمكافآت) وبيانات التشخيص. انظر القسم 3.
-
-1.6 بيانات الموافقة والإعدادات. تُخزَّن خيارات الخصوصية محليًا، مثل حالة موافقتك بموجب اللائحة العامة لحماية البيانات (GDPR) وإذن التتبّع، حتى يتمكن التطبيق من مراعاتها.
-
-لا نجمع الأسماء أو عناوين البريد الإلكتروني أو أرقام الهواتف أو بيانات الدفع أو الموقع الدقيق عبر GPS أو جهات الاتصال أو البيانات الصحية.
-
+1.6 بيانات الموافقة والإعدادات. تُخزَّن خيارات الخصوصية محليًا، مثل حالة موافقتك بموجب اللائحة العامة لحماية البيانات (GDPR) وإذن التتبّع، حتى يتمكن التطبيق من مراعاتها.
+يمكنك استخدام ميزات الدراسة دون تزويدنا باسمك أو عنوان بريدك الإلكتروني أو رقم هاتفك أو بيانات الدفع. لا يجمع التطبيق موقعك الجغرافي الدقيق عبر GPS أو جهات اتصالك أو بياناتك الصحية. إذا راسلتنا عبر البريد الإلكتروني، نتلقى عنوان بريدك والمعلومات التي تختار إرسالها حتى نتمكّن من الرد عليك.
 2. كيفية استخدام المعلومات
-
 لتقديم ميزات التطبيق دون اتصال بالإنترنت تمامًا حيثما أمكن.
-
 لجدولة التذكيرات المحلية وإشعارات المؤقّت التي تفعّلها.
-
 لعرض الإعلانات وتطبيق حدود تكرار عرضها والتحقق من المكافآت وقياس الأداء الإعلاني بصورة مجمّعة.
-
 لاحترام خيارات الموافقة التي تحددها وتسجيلها وفق ما يقتضيه القانون.
-
 3. الإعلانات وخدمات الجهات الخارجية
-
-يدمج التطبيق حِزم تطوير البرمجيات التالية التابعة لجهات خارجية. وتتصرف الجهات المقدِّمة لها بصفتها جهات تحكّم مستقلة في البيانات فيما يخص عمليات المعالجة التي تجريها.
-
+يستخدم Scholara أدوات الإعلان وأطر عمل Apple وخدمة استضافة ملفات النموذج الموضّحة أدناه. ويتصرف مقدّمو الإعلانات بصفتهم جهات تحكّم مستقلة في البيانات التي يعالجونها لأغراضهم الخاصة.
 خدمة الوساطة Unity LevelPlay ‏(Unity / ironSource) تعرض الإعلانات البينية وإعلانات المكافآت وإعلانات البانر، وتجمع البيانات الموضحة في البند 1.5. السياسة: https://unity.com/legal/privacy-policy
-
 محوّل UnityAds ‏(Unity Technologies) يتيح شبكة إعلانية ضمن LevelPlay. السياسة: https://unity.com/legal/privacy-policy
-
 محوّل Google Mobile Ads ‏(AdMob) ومنصة Google User Messaging Platform ‏(UMP) في إصدار iOS يتيحان عرض الإعلانات ونموذج الموافقة للمنطقة الاقتصادية الأوروبية والمملكة المتحدة. السياسة: https://policies.google.com/privacy
-
 تتيح خدمتا Apple SKAdNetwork / AdServices على iOS إسناد النتائج إلى الإعلانات بصورة مجمّعة تحافظ على الخصوصية. ولا تُشارَك معنا بيانات على مستوى المستخدم الفردي.
-
-يستضيف [MODEL HOST] ملف نموذج الذكاء الاصطناعي الذي يعمل على الجهاز لإتاحته للتنزيل. السياسة: [LINK]
-
+تستضيف Hugging Face ملفات النموذج. وتوضّح سياسة الخصوصية الخاصة بها كيفية تعاملها مع طلبات التنزيل. https://huggingface.co/privacy
+تنشر Qwen نموذج Qwen2-VL-2B-Instruct بموجب رخصة Apache، الإصدار 2.0. Copyright 2024 Alibaba Cloud. https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct/blob/main/LICENSE
 قد يشارك شركاء الإعلانات بيانات مع الشبكات التي يتعاملون معها. وترد قائمة محدّثة بها في وثائق خصوصية Unity. ولا ندمج حِزم تطوير برمجيات خارجية للتحليلات أو للإبلاغ عن الأعطال تنشئ ملفات تعريف للمستخدمين.
-
 4. الموافقة وخياراتك
-
+عند فتح Scholara للمرة الأولى، يمكنك قراءة هذه السياسة قبل قبولها. والموافقة على الإعلانات ومنح إذن التتبّع في iOS خياران منفصلان.
 المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا: يُعرض نموذج موافقة Google UMP قبل عرض الإعلانات المخصّصة. ويمكنك سحب موافقتك أو تغييرها في أي وقت من خلال «الإعدادات» ثم «خيارات الخصوصية».
-
 على iOS، يتطلب التتبّع إذنك عبر نافذة «شفافية تتبّع التطبيقات». وإذا رفضت، فلن تُعرض إلا إعلانات تستند إلى السياق.
-
 على Android، يمكنك إيقاف تخصيص الإعلانات وإعادة ضبط معرّف الإعلانات من إعدادات النظام.
-
 إعلانات المكافآت اختيارية دائمًا، ولا يتطلب استخدام الميزات الأساسية مشاهدة أي إعلان.
-
 يمكنك إيقاف الإشعارات من التطبيق أو من إعدادات النظام.
-
 5. الأطفال
-
 التطبيق موجّه إلى الطلاب بعمر 13 سنة فأكثر وإلى عموم المستخدمين. وهو غير موجّه إلى الأطفال دون 13 سنة، ولا نجمع عن علم معلومات شخصية منهم. إذا كنت تعتقد أن طفلًا دون 13 سنة قدّم معلومات شخصية، عبر أحد شركاء الإعلانات مثلًا، فتواصل معنا وسنساعد في حذفها.
-
 6. الاحتفاظ بالبيانات وحذفها
-
-يبقى محتواك على جهازك حتى تحذفه من التطبيق أو تزيل التطبيق. تؤدي إزالة التطبيق إلى حذف جميع البيانات المحلية، بما فيها معرّف التثبيت وسجلات الموافقة ونموذج الذكاء الاصطناعي المنزَّل. ولعدم وجود نُسخ على خوادمنا، لا يمكننا جلب محتواك أو استعادته أو حذفه عن بُعد. يُرجى إدارته من جهازك. ويحتفظ شركاء الإعلانات بالبيانات وفق سياساتهم الخاصة.
-
+يبقى محتواك على جهازك حتى تحذفه من التطبيق أو تزيل التطبيق. تؤدي إزالة التطبيق إلى حذف جميع البيانات المحلية، بما فيها معرّف التثبيت وسجلات الموافقة ونموذج الذكاء الاصطناعي المنزَّل. ولعدم وجود نُسخ على خوادمنا، لا يمكننا جلب محتواك أو استعادته أو حذفه عن بُعد. يُرجى إدارته من جهازك. ويحتفظ شركاء الإعلانات بالبيانات وفق سياساتهم الخاصة.
 7. حقوقك القانونية
-
 بموجب اللائحة العامة لحماية البيانات (GDPR) في المنطقة الاقتصادية الأوروبية والمملكة المتحدة، لك الحق في الوصول والتصحيح والمحو وتقييد المعالجة ونقل البيانات والاعتراض وسحب الموافقة. ولأن محتواك لا يغادر جهازك مطلقًا، يمكنك ممارسة معظم هذه الحقوق مباشرة في التطبيق. أما البيانات التي يحتفظ بها شركاء الإعلانات، فسنساعدك في توجيه طلبك إلى الجهة المعنية.
-
 بموجب قانونَي كاليفورنيا CCPA وCPRA، لك الحق في المعرفة والحذف ورفض «بيع» معلوماتك أو «مشاركتها». لا نبيع المعلومات الشخصية. وقد يُعدّ الإفصاح عن معرّفات الإعلانات لمنصات الإعلان «مشاركة». ويمكنك رفض ذلك باستخدام الخيارات الواردة في القسم 4.
-
-نرد على الطلبات مجانًا، وعادةً خلال شهر واحد. للتواصل: [EMAIL].
-
+نرد على الطلبات مجانًا، وعادةً خلال شهر واحد. للتواصل: chateengamedev@gmail.com.
 8. عمليات النقل الدولية
-
 لا يُعالَج محتواك إلا على جهازك. وقد يعالج شركاء الإعلانات ومضيف النموذج بيانات تقنية في الولايات المتحدة أو بلدان أخرى وفق الضمانات المبينة في سياسات الخصوصية الخاصة بهم، مثل البنود التعاقدية القياسية.
-
 9. الأمان
-
 يُحفَظ المحتوى في مساحة تخزين التطبيق الخاصة والمعزولة. وتستخدم عمليات النقل عبر الشبكة (تنزيل النموذج والإعلانات ونماذج الموافقة) بروتوكول TLS. ولا توجد لدينا كلمات مرور أو حسابات يمكن اختراقها.
-
 10. التغييرات على هذه السياسة
-
 قد نحدّث هذه السياسة. وسننشر النسخة الجديدة على هذه الصفحة مع تحديث التاريخ، وسنبرز التغييرات الجوهرية داخل التطبيق. ويُعدّ استمرارك في الاستخدام بعد التغييرات قبولًا لها.
-
 11. التواصل
-
-[chetin] · [36001 / iraq] · [CHATEENGAMEDEV@gmail.com] · [https://github.com/cxm6/Scholara-privacy-policy]
-
+chetin · 36001, Iraq · chateengamedev@gmail.com · https://github.com/cxm6/Scholara-privacy-policy/blob/main/privacy-policy
 للمسائل المتعلقة بخصوصية الإعلانات، يمكنك أيضًا التواصل مع Unity عبر https://unity.com/legal/privacy-policy.
-
 Simplified Chinese · 简体中文
-
 Scholara 隐私政策
-
-最后更新：2026年11月28日
-
-Scholara（以下简称“本应用”）是一款由 [chetin] 运营、适用于 Android 和 iOS 的移动学习辅助应用。本政策说明您使用本应用时会处理哪些信息、这些信息的用途以及您可以做出的选择。
-
+最后更新：2026年12月7日
+Scholara（以下简称“本应用”）是一款由 chetin 运营、适用于 Android 和 iOS 的移动学习辅助应用。本政策说明您使用本应用时会处理哪些信息、这些信息的用途以及您可以做出的选择。
 概要
-
 您的学习资料保留在设备上。笔记、记忆卡片、聊天记录、PDF 文件和照片均在本地存储和处理。我们没有运行任何接收您内容的服务器。
-
 AI 导师在您的手机上运行。设备上的模型会分析问题和照片，这些内容绝不会上传给我们或任何云端 AI 服务。
-
 本应用无需账户。我们不会要求您提供姓名、电子邮件地址或付款信息。
-
 广告使本应用能够免费提供。我们使用 Unity LevelPlay 广告聚合服务。广告合作伙伴会收到有限的设备和广告互动数据，详见第 3 节。仅在您同意的情况下才会展示个性化广告。
-
 您可以随时在应用内的“设置 → 隐私选项”中查看和调整您的选择。
-
 1. 我们处理的信息
-
 1.1 您创建的内容（仅限设备本地）。笔记、公式表、记忆卡片、测验和挑战结果、与设备端 AI 的聊天记录、导入的 PDF 文件、扫描的作业图像、学习计时和进度记录，均保存在您设备上本应用的私有存储空间中，不会传输给我们。
-
 1.2 照片和文档。相机和照片图库的访问权限仅用于导入您选定的作业页面。设备上的机器学习模型负责提取文字和生成讲解。图像和提取的文字均不会离开您的设备。
-
-1.3 AI 模型下载。为启用 AI 功能，本应用会从 [MODEL HOST，例如“我们的托管服务提供商 / Hugging Face”] 一次性下载机器学习模型。下载期间，托管服务提供商会处理常规技术日志（IP 地址、设备及操作系统类型、时间戳）。其中不包含用户内容。
-
+1.3 AI 模型下载。当您选择下载 AI 导师的模型时，Scholara 会从 Hugging Face 下载 Qwen2-VL-2B-Instruct。下载完成后，模型在您的设备上运行，也可以离线使用。为提供下载，Hugging Face 可能会处理您的 IP 地址、设备和操作系统信息以及下载时间。您的作业问题、照片和 AI 导师的回答均保留在设备上。
 1.4 我们创建的标识符。每次安装时都会在您的设备上生成并存储一个随机标识符。它不与任何姓名、电子邮件地址或内容关联，用于广告聚合操作以及验证激励广告是否已观看完毕。
-
 1.5 广告 SDK 收集的信息。包括设备型号、操作系统版本、IP 地址（用于估算大致位置）、广告标识符（Android 上的 Google 广告 ID；iOS 上的 Apple IDFA 仅在您通过“App 跟踪透明度”授权后使用）、广告互动（展示、点击、奖励）和诊断数据。详见第 3 节。
-
 1.6 同意和设置数据。您的隐私选择（例如 GDPR 同意状态和跟踪权限）存储在本地，以便本应用遵循这些选择。
-
-我们不收集姓名、电子邮件地址、电话号码、支付数据、精确 GPS 位置、通讯录或健康数据。
-
+使用学习功能时，您无需向我们提供姓名、电子邮件地址、电话号码或付款信息。本应用不会收集您的精确 GPS 位置、通讯录或健康数据。如果您通过电子邮件联系我们，我们会收到您的电子邮件地址及您选择发送的内容，以便回复您。
 2. 信息的用途
-
 提供本应用的各项功能，并尽可能完全离线运行。
-
 安排您启用的本地提醒和计时器通知。
-
 展示广告、限制展示频次、验证奖励，并以汇总形式衡量广告效果。
-
 尊重您的同意选择，并按法律要求加以记录。
-
 3. 广告和第三方服务
-
-本应用集成了以下第三方 SDK，其提供商就各自的数据处理活动独立担任数据控制者。
-
+Scholara 使用以下广告工具、Apple 框架和模型文件托管服务。广告服务提供商出于自身目的处理数据时，各自作为独立的数据控制者。
 Unity LevelPlay 广告聚合服务（Unity / ironSource）提供插页式广告、激励广告和横幅广告，并收集第 1.5 节所述的数据。隐私政策：https://unity.com/legal/privacy-policy
-
 UnityAds 适配器（Unity Technologies）接入 LevelPlay 中的广告网络。隐私政策：https://unity.com/legal/privacy-policy
-
 Google Mobile Ads（AdMob）适配器和 Google User Messaging Platform（UMP）（iOS 版本）用于投放广告，并向欧洲经济区和英国的用户提供同意表单。隐私政策：https://policies.google.com/privacy
-
 Apple SKAdNetwork / AdServices（iOS）以保护隐私的方式进行汇总广告归因，不会向我们共享单个用户层面的数据。
-
-[MODEL HOST] 托管供下载的设备端 AI 模型文件。隐私政策：[LINK]
-
+Hugging Face 托管模型文件。其隐私政策说明了如何处理下载请求。 https://huggingface.co/privacy
+Qwen 根据 Apache 许可证 2.0 版发布 Qwen2-VL-2B-Instruct。 Copyright 2024 Alibaba Cloud. https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct/blob/main/LICENSE
 广告合作伙伴可能会与各自的下游网络共享数据。最新名单见 Unity 的隐私文档。我们未集成会对用户进行画像的第三方分析或崩溃报告 SDK。
-
 4. 同意和您的选择
-
+首次打开 Scholara 时，您可以先阅读本政策，再决定是否接受。广告同意和 iOS 跟踪权限可分别选择。
 欧洲经济区、英国和瑞士：在展示个性化广告前，会先显示 Google UMP 同意表单。您可以随时通过“设置 → 隐私选项”撤回或更改同意。
-
 iOS：跟踪需通过“App 跟踪透明度”提示征得您的许可。如果您拒绝，则只会展示与当前情境相关的广告。
-
 Android：您可以在系统设置中关闭广告个性化功能，并重置广告 ID。
-
 观看激励广告始终是自愿的，使用核心功能无需观看广告。
-
 您可以在本应用或系统设置中关闭通知。
-
 5. 儿童
-
 本应用面向年满 13 周岁的学生及一般用户，不以未满 13 周岁的儿童为目标受众，我们也不会在知情的情况下收集其个人信息。如果您认为有未满 13 周岁的儿童提供了个人信息（例如通过广告合作伙伴），请联系我们，我们会协助删除。
-
 6. 数据保留和删除
-
 在您从应用中删除内容或卸载本应用之前，您的内容会保留在设备上。卸载将删除所有本地数据，包括安装标识符、同意记录和已下载的 AI 模型。由于我们的服务器上没有副本，我们无法远程调取、恢复或删除您的内容，请在设备上自行管理。广告合作伙伴按其各自的政策保留数据。
-
 7. 您的法定权利
-
 GDPR（欧洲经济区/英国）：您享有访问、更正、删除、限制处理、数据可携带、反对处理以及撤回同意的权利。由于内容始终保留在您的设备上，大多数权利可直接在本应用中行使。对于广告合作伙伴持有的数据，我们会协助您将请求提交给相应方。
-
 CCPA/CPRA（加利福尼亚州）：您享有知情权、删除权，以及选择退出“出售”或“共享”的权利。我们不出售个人信息。向广告平台披露广告标识符可能构成“共享”。您可以通过第 4 节所述选项选择退出。
-
-我们免费答复请求，通常在一个月内回复。联系方式：[EMAIL]。
-
+我们免费答复请求，通常在一个月内回复。联系方式：chateengamedev@gmail.com。
 8. 跨境传输
-
 您的内容仅在您的设备上处理。广告合作伙伴和模型托管服务提供商可能在美国或其他国家处理技术数据，并采取各自隐私政策中说明的保障措施（例如标准合同条款）。
-
 9. 安全
-
 内容保存在本应用隔离的私有存储空间内。网络传输（模型下载、广告和同意表单）使用 TLS。我们这边没有可能遭到入侵的密码或账户。
-
 10. 本政策的变更
-
 我们可能会更新本政策。新版本将在本页面发布，并注明更新日期。重大变更将在本应用中突出显示。变更后继续使用即表示您接受这些变更。
-
 11. 联系方式
-
-[chetin] · [36001 / iraq] · [CHATEENGAMEDEV@gmail.com] · [https://github.com/cxm6/Scholara-privacy-policy]
-
+chetin · 36001, Iraq · chateengamedev@gmail.com · https://github.com/cxm6/Scholara-privacy-policy/blob/main/privacy-policy
 如有广告隐私方面的问题，您也可以通过 https://unity.com/legal/privacy-policy 联系 Unity。
-
 French · Français
-
 Politique de confidentialité de Scholara
-
-Dernière mise à jour : 28/11/2026
-
-Scholara (l’« Application ») est une aide aux études sur Android et iOS exploitée par [chetin]. Cette politique explique quelles informations sont traitées lorsque vous utilisez l’Application, comment elles sont utilisées et quels choix s’offrent à vous.
-
+Dernière mise à jour le 7 décembre 2026
+Scholara (l’« Application ») est une aide aux études sur Android et iOS exploitée par chetin. Cette politique explique quelles informations sont traitées lorsque vous utilisez l’Application, comment elles sont utilisées et quels choix s’offrent à vous.
 En bref
-
 Vos travaux scolaires restent sur votre appareil. Notes, fiches de révision, conversations, PDF et photos sont stockés et traités localement. Nous n’exploitons aucun serveur qui reçoit vos contenus.
-
 Le tuteur IA fonctionne sur votre téléphone. Un modèle intégré à l’appareil analyse vos questions et vos photos. Elles ne sont jamais envoyées à nos services ni à un service d’IA dans le cloud.
-
 Aucun compte. Nous ne vous demandons ni votre nom, ni votre adresse électronique, ni vos coordonnées de paiement.
-
 La publicité permet de proposer l’Application gratuitement. Nous utilisons la médiation publicitaire Unity LevelPlay. Les partenaires publicitaires reçoivent certaines données sur l’appareil et les interactions avec les annonces, comme indiqué à la section 3. Les annonces personnalisées ne s’affichent qu’avec votre consentement.
-
 Vous gardez la main. Vous pouvez revoir vos choix à tout moment dans l’Application sous Paramètres → Choix de confidentialité.
-
 1. Informations que nous traitons
-
 1.1 Contenus que vous créez (uniquement sur l’appareil). Notes, feuilles de formules, fiches de mémorisation, résultats des quiz et des défis, conversations avec l’IA embarquée, PDF importés, images numérisées de devoirs, relevés du minuteur d’étude et suivi de progression restent dans l’espace de stockage privé de l’Application sur votre appareil et ne nous sont pas transmis.
-
 1.2 Photos et documents. L’accès à l’appareil photo et à la photothèque sert uniquement à importer les pages de devoirs que vous sélectionnez. Un modèle d’apprentissage automatique embarqué extrait le texte et produit les explications. Les images et le texte extrait ne quittent pas votre appareil.
-
-1.3 Téléchargement du modèle d’IA. Pour activer les fonctions d’IA, l’Application télécharge une seule fois un modèle d’apprentissage automatique depuis [MODEL HOST, par ex. « notre hébergeur / Hugging Face »]. Pendant le téléchargement, l’hébergeur traite des journaux techniques habituels (adresse IP, type d’appareil et de système d’exploitation, horodatage). Ils ne contiennent aucun contenu utilisateur.
-
+1.3 Téléchargement du modèle d’IA. Lorsque vous choisissez de télécharger le modèle du tuteur, Scholara télécharge Qwen2-VL-2B-Instruct depuis Hugging Face. Une fois téléchargé, le modèle fonctionne sur votre appareil, y compris hors ligne. Pour vous transmettre le fichier, Hugging Face peut traiter votre adresse IP, des informations sur votre appareil et son système d’exploitation, ainsi que l’heure du téléchargement. Vos questions de devoirs, vos photos et les réponses du tuteur restent sur votre appareil.
 1.4 Identifiants que nous créons. Un identifiant aléatoire propre à chaque installation est créé et conservé sur votre appareil. Il n’est associé à aucun nom, adresse électronique ou contenu. Il sert à la médiation publicitaire et à vérifier que les annonces avec récompense ont été visionnées jusqu’au bout.
-
 1.5 Informations recueillies par les kits de développement (SDK) publicitaires. Modèle de l’appareil, version du système d’exploitation, adresse IP (pour estimer la localisation), identifiants publicitaires (identifiant publicitaire Google sur Android et, sur iOS, IDFA d’Apple uniquement avec votre autorisation via App Tracking Transparency), interactions avec les annonces (impressions, clics, récompenses) et données de diagnostic. Voir la section 3.
-
 1.6 Données de consentement et de paramétrage. Vos choix de confidentialité (par exemple votre statut de consentement au titre du RGPD ou votre autorisation de suivi) sont conservés localement afin que l’Application puisse les respecter.
-
-Nous ne recueillons ni noms, ni adresses électroniques, ni numéros de téléphone, ni données de paiement, ni localisation GPS précise, ni contacts, ni données de santé.
-
+Vous pouvez utiliser les fonctions d’étude sans nous communiquer votre nom, votre adresse e-mail, votre numéro de téléphone ni vos informations de paiement. L’application ne collecte ni votre position GPS précise, ni vos contacts, ni vos données de santé. Si vous nous écrivez par e-mail, nous recevons votre adresse et les informations que vous choisissez de nous envoyer afin de pouvoir vous répondre.
 2. Utilisation des informations
-
 Fournir les fonctionnalités de l’Application, entièrement hors ligne lorsque cela est possible.
-
 Planifier les rappels locaux et les notifications du minuteur que vous activez.
-
 Afficher des annonces, limiter leur fréquence, valider les récompenses et mesurer les performances publicitaires sous forme agrégée.
-
 Respecter et consigner vos choix de consentement conformément à la loi.
-
 3. Publicité et services tiers
-
-L’Application intègre les SDK tiers suivants. Leurs fournisseurs agissent en qualité de responsables de traitement indépendants pour leurs propres traitements.
-
+Scholara utilise les outils publicitaires, les frameworks Apple et le service d’hébergement des fichiers du modèle décrits ci-dessous. Les prestataires publicitaires agissent comme responsables de traitement indépendants pour les données qu’ils traitent à leurs propres fins.
 La médiation Unity LevelPlay (Unity / ironSource) diffuse des annonces interstitielles, des annonces avec récompense et des bannières, et recueille les données décrites au point 1.5. Politique : https://unity.com/legal/privacy-policy
-
 L’adaptateur UnityAds (Unity Technologies) donne accès à un réseau publicitaire au sein de LevelPlay. Politique : https://unity.com/legal/privacy-policy
-
 L’adaptateur Google Mobile Ads (AdMob) et Google User Messaging Platform (UMP), dans la version iOS, assurent la diffusion des annonces et la présentation du formulaire de consentement pour l’EEE et le Royaume-Uni. Politique : https://policies.google.com/privacy
-
 Apple SKAdNetwork / AdServices (iOS) permet l’attribution publicitaire sous forme agrégée dans le respect de la confidentialité. Aucune donnée individuelle sur les utilisateurs ne nous est communiquée.
-
-[MODEL HOST] héberge le fichier du modèle d’IA embarqué pour en permettre le téléchargement. Politique : [LINK]
-
+Hugging Face héberge les fichiers du modèle. Sa politique de confidentialité explique comment sont traitées les demandes de téléchargement. https://huggingface.co/privacy
+Qwen publie Qwen2-VL-2B-Instruct sous licence Apache, version 2.0. Copyright 2024 Alibaba Cloud. https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct/blob/main/LICENSE
 Les partenaires publicitaires peuvent partager des données avec leurs propres réseaux en aval. La documentation de Unity sur la confidentialité en donne une liste à jour. Nous n’intégrons aucun SDK tiers d’analyse ou de signalement des plantages qui établisse des profils d’utilisateurs.
-
 4. Consentement et choix
-
+À la première ouverture de Scholara, vous pouvez lire cette politique avant de l’accepter. Le consentement publicitaire et l’autorisation de suivi sur iOS font l’objet de choix distincts.
 EEE / Royaume-Uni / Suisse : un formulaire de consentement Google UMP est présenté avant la diffusion de publicités personnalisées. Vous pouvez retirer ou modifier votre consentement à tout moment sous Paramètres → Choix de confidentialité.
-
 iOS : le suivi nécessite votre autorisation par l’intermédiaire de la demande App Tracking Transparency. En cas de refus, seules des annonces contextuelles sont diffusées.
-
 Android : vous pouvez désactiver la personnalisation des annonces et réinitialiser votre identifiant publicitaire dans les paramètres du système.
-
 Les annonces avec récompense sont toujours facultatives. Les fonctions essentielles ne nécessitent jamais de regarder une annonce.
-
 Vous pouvez désactiver les notifications dans l’Application ou dans les paramètres du système.
-
 5. Enfants
-
 L’Application s’adresse aux élèves et étudiants de 13 ans ou plus ainsi qu’au grand public. Elle ne s’adresse pas aux enfants de moins de 13 ans et nous ne recueillons pas sciemment d’informations personnelles les concernant. Si vous pensez qu’un enfant de moins de 13 ans a fourni des informations personnelles, par exemple par l’intermédiaire d’un partenaire publicitaire, contactez-nous et nous vous aiderons à les faire supprimer.
-
 6. Conservation et suppression des données
-
 Vos contenus restent sur votre appareil jusqu’à ce que vous les supprimiez dans l’Application ou que vous désinstalliez celle-ci. La désinstallation efface toutes les données locales, y compris l’identifiant d’installation, les enregistrements de consentement et le modèle d’IA téléchargé. Nos serveurs n’en conservant aucune copie, nous ne pouvons ni récupérer, ni restaurer, ni supprimer vos contenus à distance. Veuillez les gérer depuis votre appareil. Les partenaires publicitaires conservent les données conformément à leurs propres politiques.
-
 7. Vos droits
-
 RGPD (EEE/Royaume-Uni) : droits d’accès, de rectification, d’effacement, de limitation du traitement, de portabilité et d’opposition, ainsi que droit de retirer votre consentement. Vos contenus ne quittant jamais votre appareil, vous exercez la plupart de ces droits directement dans l’Application. Pour les données détenues par les partenaires publicitaires, nous vous aiderons à adresser votre demande au bon destinataire.
-
 CCPA/CPRA (Californie) : droit de savoir, droit à la suppression et droit de refuser la « vente » ou le « partage ». Nous ne vendons pas d’informations personnelles. La communication d’identifiants publicitaires à des plateformes publicitaires peut constituer un « partage ». Vous pouvez le refuser au moyen des options décrites à la section 4.
-
-Nous répondons gratuitement aux demandes, généralement dans un délai d’un mois. Contact : [EMAIL].
-
+Nous répondons gratuitement aux demandes, généralement dans un délai d’un mois. Contact : chateengamedev@gmail.com.
 8. Transferts internationaux
-
 Vos contenus sont traités uniquement sur votre appareil. Les partenaires publicitaires et l’hébergeur du modèle peuvent traiter des données techniques aux États-Unis ou dans d’autres pays selon les garanties décrites dans leurs politiques de confidentialité (par exemple les clauses contractuelles types).
-
 9. Sécurité
-
 Les contenus sont conservés dans l’espace de stockage privé et isolé de l’Application. Les échanges réseau (téléchargement du modèle, annonces, formulaires de consentement) utilisent TLS. De notre côté, il n’existe aucun mot de passe ni compte susceptible d’être compromis.
-
 10. Modifications de cette politique
-
 Nous pouvons mettre à jour cette politique. La nouvelle version sera publiée sur cette page avec une date actualisée. Les modifications importantes seront signalées dans l’Application. En continuant à utiliser l’Application après les modifications, vous les acceptez.
-
 11. Contact
-
-[chetin] · [36001 / iraq] · [CHATEENGAMEDEV@gmail.com] · [https://github.com/cxm6/Scholara-privacy-policy]
-
+chetin · 36001, Iraq · chateengamedev@gmail.com · https://github.com/cxm6/Scholara-privacy-policy/blob/main/privacy-policy
 Pour toute question de confidentialité liée à la publicité, vous pouvez également contacter Unity via https://unity.com/legal/privacy-policy.
-
 German · Deutsch
-
 Datenschutzerklärung für Scholara
-
-Zuletzt aktualisiert am 28.11.2026
-
-Scholara (die „App“) ist eine mobile Lernhilfe für Android und iOS und wird von [chetin] betrieben. Diese Erklärung erläutert, welche Informationen bei der Nutzung der App verarbeitet werden, wofür sie verwendet werden und welche Wahlmöglichkeiten Sie haben.
-
+Zuletzt aktualisiert am 7. Dezember 2026
+Scholara (die „App“) ist eine mobile Lernhilfe für Android und iOS und wird von chetin betrieben. Diese Erklärung erläutert, welche Informationen bei der Nutzung der App verarbeitet werden, wofür sie verwendet werden und welche Wahlmöglichkeiten Sie haben.
 Das Wichtigste in Kürze
-
 Ihre Lernunterlagen bleiben auf Ihrem Gerät. Notizen, Lernkarten, Chats, PDFs und Fotos werden lokal gespeichert und verarbeitet. Wir betreiben keine Server, die Ihre Inhalte empfangen.
-
 Der KI-Tutor läuft auf Ihrem Smartphone. Ein Modell auf dem Gerät analysiert Fragen und Fotos. Diese werden weder an uns noch an einen KI-Clouddienst hochgeladen.
-
 Es gibt keine Konten. Wir fragen weder nach Ihrem Namen noch nach Ihrer E-Mail-Adresse oder Ihren Zahlungsdaten.
-
 Werbung ermöglicht die kostenlose Nutzung der App. Wir nutzen die Werbevermittlung von Unity LevelPlay. Werbepartner erhalten in begrenztem Umfang Daten zum Gerät und zu Interaktionen mit Werbung, wie in Abschnitt 3 beschrieben. Personalisierte Werbung wird nur mit Ihrer Einwilligung angezeigt.
-
 Sie können Ihre Auswahl jederzeit in der App unter Einstellungen → Datenschutzoptionen überprüfen und ändern.
-
 1. Welche Informationen wir verarbeiten
-
 1.1 Von Ihnen erstellte Inhalte (nur auf dem Gerät). Notizen, Formelsammlungen, Lernkarten, Ergebnisse von Quiz und Herausforderungen, Chats mit der lokalen KI, importierte PDFs, eingescannte Hausaufgaben sowie Aufzeichnungen des Lerntimers und des Lernfortschritts werden im privaten Speicher der App auf Ihrem Gerät abgelegt und nicht an uns übermittelt.
-
 1.2 Fotos und Dokumente. Der Zugriff auf Kamera und Fotomediathek dient ausschließlich dem Import der von Ihnen ausgewählten Hausaufgabenseiten. Ein Modell für maschinelles Lernen auf Ihrem Gerät extrahiert den Text und erstellt Erklärungen. Bilder und extrahierter Text verlassen Ihr Gerät nicht.
-
-1.3 Download des KI-Modells. Zur Aktivierung der KI-Funktionen lädt die App einmalig ein Modell für maschinelles Lernen von [MODEL HOST, z. B. „unser Hostinganbieter / Hugging Face“] herunter. Dabei verarbeitet der Hostinganbieter übliche technische Protokolldaten (IP-Adresse, Geräte- und Betriebssystemtyp, Zeitstempel). Nutzerinhalte sind darin nicht enthalten.
-
+1.3 Download des KI-Modells. Wenn Sie sich für den Download des KI-Tutormodells entscheiden, lädt Scholara Qwen2-VL-2B-Instruct von Hugging Face herunter. Anschließend läuft das Modell auf Ihrem Gerät, auch offline. Um die Datei bereitzustellen, kann Hugging Face Ihre IP-Adresse, Angaben zu Ihrem Gerät und Betriebssystem sowie den Zeitpunkt des Downloads verarbeiten. Ihre Hausaufgabenfragen, Fotos und die Antworten des Tutors bleiben auf Ihrem Gerät.
 1.4 Von uns erzeugte Kennungen. Auf Ihrem Gerät wird pro Installation eine zufällige Kennung erzeugt und gespeichert. Sie ist weder mit einem Namen noch mit einer E-Mail-Adresse oder Inhalten verknüpft. Sie dient der Werbevermittlung und der Prüfung, ob Werbung mit Belohnung vollständig angesehen wurde.
-
 1.5 Von Werbe-SDKs erfasste Informationen. Gerätemodell, Betriebssystemversion, IP-Adresse (zur Ermittlung des ungefähren Standorts), Werbekennungen (Google-Werbe-ID auf Android, Apple-IDFA auf iOS nur mit Ihrer über App Tracking Transparency erteilten Erlaubnis), Interaktionen mit Anzeigen (Einblendungen, Klicks, Belohnungen) und Diagnosedaten. Siehe Abschnitt 3.
-
 1.6 Einwilligungs- und Einstellungsdaten. Ihre Datenschutzentscheidungen (z. B. Einwilligungsstatus nach der DSGVO, Tracking-Erlaubnis) werden lokal gespeichert, damit die App sie berücksichtigen kann.
-
-Wir erfassen keine Namen, E-Mail-Adressen, Telefonnummern, Zahlungsdaten, genauen GPS-Standorte, Kontakte oder Gesundheitsdaten.
-
+Sie können die Lernfunktionen nutzen, ohne uns Ihren Namen, Ihre E-Mail-Adresse, Ihre Telefonnummer oder Zahlungsdaten mitzuteilen. Die App erhebt weder Ihren genauen GPS-Standort noch Ihre Kontakte oder Gesundheitsdaten. Wenn Sie uns eine E-Mail schreiben, erhalten wir Ihre E-Mail-Adresse und die Informationen, die Sie uns schicken möchten, damit wir Ihnen antworten können.
 2. Wofür wir die Informationen verwenden
-
 Um die Funktionen der App bereitzustellen, soweit möglich vollständig offline.
-
 Um von Ihnen aktivierte lokale Erinnerungen und Timer-Benachrichtigungen zu planen.
-
 Um Anzeigen einzublenden, ihre Häufigkeit zu begrenzen, Belohnungen zu prüfen und den Werbeerfolg in aggregierter Form zu messen.
-
 Um Ihre Einwilligungsentscheidungen zu beachten und wie gesetzlich vorgeschrieben zu dokumentieren.
-
 3. Werbung und Dienste Dritter
-
-Die App bindet die folgenden Software Development Kits (SDKs) von Drittanbietern ein. Die Anbieter sind für ihre eigene Datenverarbeitung jeweils eigenständig verantwortlich.
-
+Scholara verwendet die folgenden Werbewerkzeuge, Apple-Frameworks und einen Hostingdienst für die Modelldateien. Für Daten, die sie zu eigenen Zwecken verarbeiten, sind die Werbeanbieter eigenständig verantwortlich.
 Die Werbevermittlung Unity LevelPlay (Unity / ironSource) spielt bildschirmfüllende Zwischenanzeigen, Anzeigen mit Belohnung und Banner aus und erfasst die unter 1.5 beschriebenen Daten. Datenschutzerklärung: https://unity.com/legal/privacy-policy
-
 Der UnityAds-Adapter (Unity Technologies) bindet ein Werbenetzwerk innerhalb von LevelPlay ein. Datenschutzerklärung: https://unity.com/legal/privacy-policy
-
 Der Google Mobile Ads (AdMob)-Adapter und die Google User Messaging Platform (UMP) dienen in der iOS-Version der Anzeigenauslieferung und der Bereitstellung des Einwilligungsformulars für den EWR und das Vereinigte Königreich. Datenschutzerklärung: https://policies.google.com/privacy
-
 Apple SKAdNetwork / AdServices (iOS) ermöglicht die datenschutzwahrende, aggregierte Zuordnung von Ergebnissen zu Werbemaßnahmen. Wir erhalten keine Daten auf Ebene einzelner Nutzer.
-
-[MODEL HOST] stellt die Modelldatei für die KI auf dem Gerät zum Download bereit. Datenschutzerklärung: [LINK]
-
+Hugging Face stellt die Modelldateien zum Download bereit. Wie Downloadanfragen verarbeitet werden, erläutert die Datenschutzerklärung von Hugging Face. https://huggingface.co/privacy
+Qwen veröffentlicht Qwen2-VL-2B-Instruct unter der Apache-Lizenz, Version 2.0. Copyright 2024 Alibaba Cloud. https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct/blob/main/LICENSE
 Werbepartner können Daten an ihre nachgelagerten Netzwerke weitergeben. Eine aktuelle Liste finden Sie in den Datenschutzunterlagen von Unity. Wir binden keine Analyse- oder Absturzmelde-SDKs Dritter ein, die Nutzerprofile erstellen.
-
 4. Einwilligung und Wahlmöglichkeiten
-
+Beim ersten Öffnen von Scholara können Sie diese Datenschutzerklärung lesen, bevor Sie sie akzeptieren. Über die Einwilligung in Werbung und die iOS-Tracking-Erlaubnis entscheiden Sie gesondert.
 EWR / Vereinigtes Königreich / Schweiz: Vor der Anzeige personalisierter Werbung wird ein Einwilligungsformular von Google UMP angezeigt. Unter Einstellungen → Datenschutzoptionen können Sie Ihre Einwilligung jederzeit widerrufen oder ändern.
-
 iOS: Tracking erfordert Ihre Erlaubnis über die Abfrage von App Tracking Transparency. Lehnen Sie ab, wird ausschließlich kontextbezogene Werbung angezeigt.
-
 Android: In den Systemeinstellungen können Sie die Personalisierung von Werbung deaktivieren und Ihre Werbe-ID zurücksetzen.
-
 Anzeigen mit Belohnung sind stets freiwillig. Für die Grundfunktionen müssen Sie niemals eine Anzeige ansehen.
-
 Benachrichtigungen lassen sich in der App oder in den Systemeinstellungen deaktivieren.
-
 5. Kinder
-
 Die App richtet sich an Lernende ab 13 Jahren und die allgemeine Nutzerschaft. Sie richtet sich nicht an Kinder unter 13 Jahren, und wir erheben wissentlich keine personenbezogenen Daten von ihnen. Wenn Sie glauben, dass ein Kind unter 13 Jahren personenbezogene Daten angegeben hat, etwa über einen Werbepartner, kontaktieren Sie uns. Wir unterstützen Sie bei der Löschung.
-
 6. Speicherung und Löschung von Daten
-
 Ihre Inhalte bleiben auf Ihrem Gerät, bis Sie sie in der App löschen oder die App deinstallieren. Bei der Deinstallation werden alle lokalen Daten einschließlich Installationskennung, Einwilligungsnachweisen und heruntergeladenem KI-Modell entfernt. Da auf unseren Servern keine Kopien vorliegen, können wir Ihre Inhalte aus der Ferne weder abrufen noch wiederherstellen oder löschen. Bitte verwalten Sie diese auf Ihrem Gerät. Werbepartner speichern Daten nach ihren eigenen Richtlinien.
-
 7. Ihre gesetzlichen Rechte
-
 DSGVO (EWR/Vereinigtes Königreich): Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit, Widerspruch und Widerruf der Einwilligung. Da die Inhalte Ihr Gerät nie verlassen, üben Sie die meisten Rechte direkt in der App aus. Bei Daten, die Werbepartner speichern, helfen wir Ihnen, Ihre Anfrage an die richtige Stelle zu richten.
-
 CCPA/CPRA (Kalifornien): Recht auf Auskunft und Löschung sowie auf Widerspruch gegen den „Verkauf“ oder die „Weitergabe“. Wir verkaufen keine personenbezogenen Daten. Die Offenlegung von Werbekennungen gegenüber Werbeplattformen kann als „Weitergabe“ gelten. Sie können ihr über die Optionen in Abschnitt 4 widersprechen.
-
-Anfragen beantworten wir kostenlos, in der Regel innerhalb eines Monats. Kontakt: [EMAIL].
-
+Anfragen beantworten wir kostenlos, in der Regel innerhalb eines Monats. Kontakt: chateengamedev@gmail.com.
 8. Internationale Datenübermittlungen
-
 Ihre Inhalte werden ausschließlich auf Ihrem Gerät verarbeitet. Werbepartner und der Hostinganbieter des Modells können technische Daten in den USA oder anderen Ländern verarbeiten. Dabei gelten die in ihren Datenschutzerklärungen beschriebenen Garantien (z. B. Standardvertragsklauseln).
-
 9. Sicherheit
-
 Inhalte werden im abgeschotteten privaten Speicher der App aufbewahrt. Netzwerkübertragungen (Modelldownload, Anzeigen, Einwilligungsformulare) nutzen TLS. Auf unserer Seite gibt es keine Passwörter oder Konten, die kompromittiert werden könnten.
-
 10. Änderungen dieser Erklärung
-
 Wir können diese Erklärung aktualisieren. Die neue Fassung wird mit aktualisiertem Datum auf dieser Seite veröffentlicht. Auf wesentliche Änderungen weisen wir in der App hin. Mit der weiteren Nutzung nach einer Änderung erklären Sie sich damit einverstanden.
-
 11. Kontakt
-
-[chetin] · [36001 / iraq] · [CHATEENGAMEDEV@gmail.com] · [https://github.com/cxm6/Scholara-privacy-policy]
-
+chetin · 36001, Iraq · chateengamedev@gmail.com · https://github.com/cxm6/Scholara-privacy-policy/blob/main/privacy-policy
 Bei Datenschutzfragen zu Werbung können Sie sich auch über https://unity.com/legal/privacy-policy an Unity wenden.
-
 Polish · Polski
-
 Polityka prywatności Scholara
-
-Ostatnia aktualizacja: 28.11.2026
-
-Scholara („Aplikacja”) to mobilny asystent nauki na urządzenia z systemem Android lub iOS. Operatorem Aplikacji jest [chetin]. Niniejsza polityka wyjaśnia, jakie informacje są przetwarzane podczas korzystania z Aplikacji, w jakim celu i jakie masz możliwości wyboru.
-
+Ostatnia aktualizacja: 7 grudnia 2026 r.
+Scholara („Aplikacja”) to mobilny asystent nauki na urządzenia z systemem Android lub iOS. Operatorem Aplikacji jest chetin. Niniejsza polityka wyjaśnia, jakie informacje są przetwarzane podczas korzystania z Aplikacji, w jakim celu i jakie masz możliwości wyboru.
 W skrócie
-
 Twoje materiały szkolne pozostają na urządzeniu. Notatki, fiszki, rozmowy, pliki PDF i zdjęcia są przechowywane i przetwarzane lokalnie. Nie utrzymujemy serwerów, które odbierają Twoje treści.
-
 Asystent AI działa na Twoim telefonie. Model działający na urządzeniu analizuje pytania i zdjęcia. Nigdy nie są one przesyłane do nas ani do żadnej usługi AI w chmurze.
-
 Nie ma kont użytkowników. Nie prosimy o imię i nazwisko, adres e-mail ani dane płatnicze.
-
 Dzięki reklamom Aplikacja jest bezpłatna. Korzystamy z pośrednictwa reklamowego Unity LevelPlay. Partnerzy reklamowi otrzymują ograniczony zakres danych o urządzeniu i interakcjach z reklamami, opisany w sekcji 3. Reklamy spersonalizowane wyświetlamy wyłącznie za Twoją zgodą.
-
 W każdej chwili możesz sprawdzić i zmienić swoje wybory w Aplikacji w sekcji Ustawienia → Opcje prywatności.
-
 1. Informacje, które przetwarzamy
-
 1.1 Tworzone przez Ciebie treści (wyłącznie na urządzeniu). Notatki, karty wzorów, fiszki, wyniki quizów i wyzwań, rozmowy z AI działającą na urządzeniu, zaimportowane pliki PDF, skany prac domowych, zapisy czasu nauki i postępów są przechowywane w prywatnej pamięci Aplikacji na Twoim urządzeniu. Nie są do nas przesyłane.
-
 1.2 Zdjęcia i dokumenty. Dostęp do aparatu i biblioteki zdjęć służy wyłącznie importowaniu wybranych przez Ciebie stron z pracą domową. Model uczenia maszynowego na urządzeniu odczytuje tekst i generuje objaśnienia. Obrazy i odczytany tekst nie opuszczają urządzenia.
-
-1.3 Pobieranie modelu AI. Aby włączyć funkcje AI, Aplikacja jednorazowo pobiera model uczenia maszynowego z [MODEL HOST, np. „nasz dostawca hostingu / Hugging Face”]. Podczas pobierania dostawca przetwarza standardowe dzienniki techniczne (adres IP, typ urządzenia i systemu operacyjnego, znacznik czasu). Nie zawierają one treści użytkownika.
-
+1.3 Pobieranie modelu AI. Gdy wybierzesz pobranie modelu korepetytora AI, Scholara pobierze Qwen2-VL-2B-Instruct z serwisu Hugging Face. Po pobraniu model działa na Twoim urządzeniu, również bez dostępu do internetu. Aby udostępnić plik, Hugging Face może przetwarzać Twój adres IP, informacje o urządzeniu i systemie operacyjnym oraz czas pobrania. Pytania dotyczące zadań domowych, zdjęcia i odpowiedzi korepetytora pozostają na Twoim urządzeniu.
 1.4 Tworzone przez nas identyfikatory. Na urządzeniu generowany i przechowywany jest losowy identyfikator danej instalacji, niepowiązany z żadnym imieniem i nazwiskiem, adresem e-mail ani treścią. Służy do obsługi pośrednictwa reklamowego i potwierdzania obejrzenia reklam z nagrodą do końca.
-
 1.5 Informacje zbierane przez reklamowe zestawy SDK. Model urządzenia, wersja systemu operacyjnego, adres IP (do ustalania przybliżonej lokalizacji), identyfikatory reklamowe (identyfikator reklamowy Google w Androidzie, a w iOS identyfikator Apple IDFA tylko za zgodą udzieloną w ramach App Tracking Transparency), interakcje z reklamami (wyświetlenia, kliknięcia, nagrody) i dane diagnostyczne. Zob. sekcja 3.
-
 1.6 Dane dotyczące zgody i ustawień. Twoje wybory dotyczące prywatności (np. status zgody na gruncie RODO, zezwolenie na śledzenie) są zapisywane lokalnie, aby Aplikacja mogła je respektować.
-
-Nie zbieramy imion i nazwisk, adresów e-mail, numerów telefonu, danych płatniczych, dokładnej lokalizacji GPS, kontaktów ani danych o zdrowiu.
-
+Możesz korzystać z funkcji edukacyjnych bez podawania nam imienia i nazwiska, adresu e-mail, numeru telefonu czy danych płatniczych. Aplikacja nie zbiera danych o dokładnej lokalizacji GPS, kontaktach ani zdrowiu. Jeśli do nas napiszesz, otrzymamy Twój adres e-mail i informacje, które zdecydujesz się przesłać, abyśmy mogli Ci odpowiedzieć.
 2. Jak wykorzystujemy informacje
-
 Aby udostępniać funkcje Aplikacji, w miarę możliwości całkowicie offline.
-
 Aby planować włączone przez Ciebie lokalne przypomnienia i powiadomienia minutnika.
-
 Aby wyświetlać reklamy, ograniczać częstotliwość ich wyświetlania, weryfikować nagrody i mierzyć skuteczność reklam w formie zbiorczej.
-
 Aby respektować Twoje decyzje dotyczące zgody i rejestrować je zgodnie z wymogami prawa.
-
 3. Reklamy i usługi podmiotów trzecich
-
-Aplikacja korzysta z poniższych zestawów SDK podmiotów trzecich. Ich dostawcy działają jako niezależni administratorzy danych w zakresie własnych czynności przetwarzania.
-
+Scholara korzysta z wymienionych poniżej narzędzi reklamowych, platform programistycznych Apple oraz usługi hostingu plików modelu. Dostawcy reklam działają jako niezależni administratorzy danych, które przetwarzają do własnych celów.
 Usługa pośrednictwa Unity LevelPlay (Unity / ironSource) wyświetla reklamy pełnoekranowe, reklamy z nagrodą i banery oraz zbiera dane opisane w pkt 1.5. Polityka: https://unity.com/legal/privacy-policy
-
 Adapter UnityAds (Unity Technologies) zapewnia dostęp do sieci reklamowej w ramach LevelPlay. Polityka: https://unity.com/legal/privacy-policy
-
 Adapter Google Mobile Ads (AdMob) i Google User Messaging Platform (UMP) w wersji na iOS służą do emisji reklam i wyświetlania formularza zgody dla EOG i Wielkiej Brytanii. Polityka: https://policies.google.com/privacy
-
 Apple SKAdNetwork / AdServices (iOS) umożliwia zbiorcze przypisywanie wyników do reklam z zachowaniem prywatności. Nie otrzymujemy danych dotyczących poszczególnych użytkowników.
-
-[MODEL HOST] udostępnia do pobrania plik modelu AI działającego na urządzeniu. Polityka: [LINK]
-
+Hugging Face udostępnia pliki modelu do pobrania. W swojej polityce prywatności wyjaśnia, jak obsługuje żądania pobrania. https://huggingface.co/privacy
+Qwen udostępnia Qwen2-VL-2B-Instruct na licencji Apache w wersji 2.0. Copyright 2024 Alibaba Cloud. https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct/blob/main/LICENSE
 Partnerzy reklamowi mogą udostępniać dane sieciom, z którymi współpracują. Aktualna lista znajduje się w dokumentacji Unity dotyczącej prywatności. Nie integrujemy zewnętrznych zestawów SDK do analiz lub raportowania awarii, które profilują użytkowników.
-
 4. Zgoda i dostępne opcje
-
+Po pierwszym otwarciu aplikacji Scholara możesz przeczytać tę politykę przed jej zaakceptowaniem. Zgoda na reklamy i zezwolenie na śledzenie w iOS to osobne decyzje.
 EOG / Wielka Brytania / Szwajcaria: przed wyświetleniem reklam spersonalizowanych pojawia się formularz zgody Google UMP. W każdej chwili możesz wycofać lub zmienić zgodę w sekcji Ustawienia → Opcje prywatności.
-
 iOS: śledzenie wymaga zezwolenia udzielonego za pośrednictwem komunikatu App Tracking Transparency. W przypadku odmowy wyświetlane są wyłącznie reklamy kontekstowe.
-
 Android: w ustawieniach systemu możesz wyłączyć personalizację reklam i zresetować identyfikator reklamowy.
-
 Reklamy z nagrodą są zawsze dobrowolne. Korzystanie z podstawowych funkcji nigdy nie wymaga obejrzenia reklamy.
-
 Powiadomienia można wyłączyć w Aplikacji lub w ustawieniach systemu.
-
 5. Dzieci
-
 Aplikacja jest przeznaczona dla uczniów w wieku co najmniej 13 lat i ogółu użytkowników. Nie jest skierowana do dzieci poniżej 13 lat i nie zbieramy świadomie ich danych osobowych. Jeśli uważasz, że dziecko poniżej 13 lat podało dane osobowe (np. za pośrednictwem partnera reklamowego), skontaktuj się z nami, a pomożemy w ich usunięciu.
-
 6. Przechowywanie i usuwanie danych
-
 Treści pozostają na urządzeniu, dopóki nie usuniesz ich w Aplikacji lub nie odinstalujesz Aplikacji. Odinstalowanie usuwa wszystkie dane lokalne, w tym identyfikator instalacji, zapisy zgód i pobrany model AI. Ponieważ na naszych serwerach nie ma kopii, nie możemy zdalnie pobrać, przywrócić ani usunąć Twoich treści. Zarządzaj nimi na urządzeniu. Partnerzy reklamowi przechowują dane zgodnie z własnymi politykami.
-
 7. Twoje prawa
-
 RODO (EOG/Wielka Brytania): prawo dostępu, sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia danych, sprzeciwu i wycofania zgody. Ponieważ treści nie opuszczają urządzenia, większość praw możesz realizować bezpośrednio w Aplikacji. W przypadku danych przechowywanych przez partnerów reklamowych pomożemy Ci skierować wniosek do właściwego odbiorcy.
-
 CCPA/CPRA (Kalifornia): prawo do informacji i usunięcia danych oraz do sprzeciwu wobec ich „sprzedaży” lub „udostępniania”. Nie sprzedajemy danych osobowych. Ujawnienie identyfikatorów reklamowych platformom reklamowym może stanowić „udostępnianie”. Możesz się temu sprzeciwić za pomocą opcji opisanych w sekcji 4.
-
-Na wnioski odpowiadamy bezpłatnie, zazwyczaj w ciągu miesiąca. Kontakt: [EMAIL].
-
+Na wnioski odpowiadamy bezpłatnie, zazwyczaj w ciągu miesiąca. Kontakt: chateengamedev@gmail.com.
 8. Międzynarodowe przekazywanie danych
-
 Twoje treści są przetwarzane wyłącznie na Twoim urządzeniu. Partnerzy reklamowi i dostawca hostingu modelu mogą przetwarzać dane techniczne w Stanach Zjednoczonych lub innych krajach z zastosowaniem zabezpieczeń opisanych w ich politykach prywatności (np. standardowych klauzul umownych).
-
 9. Bezpieczeństwo
-
 Treści są przechowywane w odizolowanej, prywatnej pamięci Aplikacji. Transmisja sieciowa (pobieranie modelu, reklamy, formularze zgody) korzysta z TLS. Po naszej stronie nie ma haseł ani kont, których bezpieczeństwo mogłoby zostać naruszone.
-
 10. Zmiany polityki
-
 Możemy aktualizować tę politykę. Nową wersję opublikujemy na tej stronie ze zaktualizowaną datą, a istotne zmiany wyróżnimy w Aplikacji. Dalsze korzystanie z Aplikacji po zmianach oznacza ich akceptację.
-
 11. Kontakt
-
-[chetin] · [36001 / iraq] · [CHATEENGAMEDEV@gmail.com] · [https://github.com/cxm6/Scholara-privacy-policy]
-
+chetin · 36001, Iraq · chateengamedev@gmail.com · https://github.com/cxm6/Scholara-privacy-policy/blob/main/privacy-policy
 W sprawach prywatności związanych z reklamami możesz również skontaktować się z Unity za pośrednictwem https://unity.com/legal/privacy-policy.
-
 Russian · Русский
-
 Политика конфиденциальности Scholara
-
-Последнее обновление: 28.11.2026
-
-Scholara («Приложение») — мобильный помощник в учёбе для Android и iOS. Оператор Приложения — [chetin]. В этой политике описано, какие сведения обрабатываются при использовании Приложения, как они используются и какие у вас есть возможности выбора.
-
+Последнее обновление: 7 декабря 2026 года
+Scholara («Приложение») — мобильный помощник в учёбе для Android и iOS. Оператор Приложения — chetin. В этой политике описано, какие сведения обрабатываются при использовании Приложения, как они используются и какие у вас есть возможности выбора.
 Кратко
-
 Ваши учебные материалы остаются на устройстве. Заметки, учебные карточки, переписка, PDF-файлы и фотографии хранятся и обрабатываются локально. У нас нет серверов, которые получают ваши материалы.
-
 ИИ-репетитор работает на вашем телефоне. Модель на устройстве анализирует вопросы и фотографии. Они никогда не загружаются ни к нам, ни в какой-либо облачный сервис ИИ.
-
 Учётных записей нет. Мы не запрашиваем ваше имя, адрес электронной почты или платёжные реквизиты.
-
 Благодаря рекламе Приложение бесплатно. Мы используем платформу рекламного посредничества Unity LevelPlay. Рекламные партнёры получают ограниченный набор данных об устройстве и взаимодействии с рекламой, как описано в разделе 3. Персонализированная реклама показывается только с вашего согласия.
-
 Вы можете в любое время пересмотреть свой выбор в Приложении в разделе «Настройки → Параметры конфиденциальности».
-
 1. Какие сведения мы обрабатываем
-
 1.1 Создаваемые вами материалы (только на устройстве). Заметки, листы с формулами, учебные карточки, результаты тестов и заданий, переписка с ИИ на устройстве, импортированные PDF-файлы, сканы домашних заданий, записи учебного таймера и сведения об успехах хранятся в закрытом хранилище Приложения на устройстве и не передаются нам.
-
 1.2 Фотографии и документы. Доступ к камере и фототеке используется только для импорта выбранных вами страниц с домашним заданием. Модель машинного обучения на устройстве извлекает текст и формирует пояснения. Изображения и извлечённый текст не покидают ваше устройство.
-
-1.3 Загрузка модели ИИ. Для включения функций ИИ Приложение однократно загружает модель машинного обучения из [MODEL HOST, например «наш хостинг-провайдер / Hugging Face»]. При загрузке хостинг-провайдер обрабатывает стандартные технические журналы (IP-адрес, тип устройства и ОС, отметка времени). Материалы пользователя в них не входят.
-
+1.3 Загрузка модели ИИ. Если вы выбираете загрузку модели ИИ-репетитора, Scholara скачивает Qwen2-VL-2B-Instruct с Hugging Face. После загрузки модель работает на вашем устройстве, в том числе без подключения к интернету. Чтобы передать файл, Hugging Face может обрабатывать ваш IP-адрес, сведения об устройстве и операционной системе, а также время загрузки. Вопросы по домашним заданиям, фотографии и ответы репетитора остаются на вашем устройстве.
 1.4 Создаваемые нами идентификаторы. Для каждой установки на устройстве создаётся и хранится случайный идентификатор. Он не связан с именем, электронной почтой или материалами. Он используется для работы платформы рекламного посредничества и проверки полного просмотра рекламы с вознаграждением.
-
 1.5 Сведения, собираемые рекламными SDK. Модель устройства, версия ОС, IP-адрес (для определения примерного местоположения), рекламные идентификаторы (рекламный идентификатор Google в Android, Apple IDFA в iOS — только с вашего разрешения через App Tracking Transparency), взаимодействия с рекламой (показы, клики, вознаграждения) и диагностические данные. См. раздел 3.
-
 1.6 Данные о согласии и настройках. Выбранные вами параметры конфиденциальности (например, статус согласия по GDPR, разрешение на отслеживание) сохраняются локально, чтобы Приложение могло их соблюдать.
-
-Мы не собираем имена, адреса электронной почты, номера телефонов, платёжные данные, точные GPS-координаты, контакты или сведения о здоровье.
-
+Чтобы пользоваться учебными функциями, вам не нужно сообщать нам имя, адрес электронной почты, номер телефона или платёжные данные. Приложение не собирает точные GPS-координаты, контакты или сведения о здоровье. Если вы напишете нам по электронной почте, мы получим ваш адрес и те сведения, которые вы решите отправить, чтобы ответить вам.
 2. Как используются сведения
-
 Для работы функций Приложения, по возможности полностью без подключения к интернету.
-
 Для планирования включённых вами локальных напоминаний и уведомлений таймера.
-
 Для показа рекламы, ограничения частоты показов, проверки вознаграждений и оценки эффективности рекламы в обобщённом виде.
-
 Для соблюдения и регистрации ваших решений о согласии в соответствии с законом.
-
 3. Реклама и сторонние сервисы
-
-В Приложение встроены перечисленные ниже сторонние SDK. Их поставщики выступают независимыми операторами данных в отношении собственной обработки.
-
+Scholara использует перечисленные ниже рекламные инструменты, программные платформы Apple и сервис размещения файлов модели. Поставщики рекламы самостоятельно отвечают за обработку данных для собственных целей.
 Платформа рекламного посредничества Unity LevelPlay (Unity / ironSource) показывает межстраничную рекламу, рекламу с вознаграждением и баннеры и собирает данные, описанные в п. 1.5. Политика: https://unity.com/legal/privacy-policy
-
 Адаптер UnityAds (Unity Technologies) подключает рекламную сеть в составе LevelPlay. Политика: https://unity.com/legal/privacy-policy
-
 Адаптер Google Mobile Ads (AdMob) и Google User Messaging Platform (UMP) в версии для iOS обеспечивают показ рекламы и формы согласия для ЕЭЗ и Великобритании. Политика: https://policies.google.com/privacy
-
 Apple SKAdNetwork / AdServices (iOS) позволяет оценивать вклад рекламы в результаты в обобщённом виде с сохранением конфиденциальности. Данные об отдельных пользователях нам не передаются.
-
-[MODEL HOST] размещает для скачивания файл модели ИИ, которая работает на устройстве. Политика: [LINK]
-
+Файлы модели размещены на Hugging Face. В политике конфиденциальности сервиса указано, как он обрабатывает запросы на загрузку. https://huggingface.co/privacy
+Qwen распространяет Qwen2-VL-2B-Instruct по лицензии Apache версии 2.0. Copyright 2024 Alibaba Cloud. https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct/blob/main/LICENSE
 Рекламные партнёры могут передавать данные сетям, с которыми они работают. Актуальный список приведён в документации Unity о конфиденциальности. Мы не используем сторонние SDK для аналитики или отчётов о сбоях, которые составляют профили пользователей.
-
 4. Согласие и ваш выбор
-
+При первом запуске Scholara вы можете прочитать эту политику, прежде чем принять её. Согласие на рекламу и разрешение на отслеживание в iOS запрашиваются отдельно.
 ЕЭЗ / Великобритания / Швейцария: перед показом персонализированной рекламы отображается форма согласия Google UMP. Вы можете в любое время отозвать или изменить согласие в разделе «Настройки → Параметры конфиденциальности».
-
 iOS: для отслеживания требуется ваше разрешение через системный запрос App Tracking Transparency. Если вы откажете, будет показываться только контекстная реклама.
-
 Android: в системных настройках можно отключить персонализацию рекламы и сбросить рекламный идентификатор.
-
 Просмотр рекламы с вознаграждением всегда доброволен. Для использования основных функций смотреть рекламу не требуется.
-
 Уведомления можно отключить в Приложении или в настройках системы.
-
 5. Дети
-
 Приложение предназначено для учащихся от 13 лет и широкого круга пользователей. Оно не ориентировано на детей младше 13 лет, и мы не собираем их персональные данные заведомо. Если вы полагаете, что ребёнок младше 13 лет предоставил персональные данные (например, через рекламного партнёра), свяжитесь с нами, и мы поможем с их удалением.
-
 6. Хранение и удаление данных
-
 Ваши материалы остаются на устройстве, пока вы не удалите их в Приложении или не удалите само Приложение. Удаление Приложения стирает все локальные данные, включая идентификатор установки, записи о согласии и загруженную модель ИИ. На наших серверах нет копий, поэтому мы не можем дистанционно получить, восстановить или удалить ваши материалы. Управляйте ими со своего устройства. Рекламные партнёры хранят данные согласно собственным политикам.
-
 7. Ваши законные права
-
 GDPR (ЕЭЗ/Великобритания): право на доступ, исправление, удаление, ограничение обработки, переносимость данных, возражение и отзыв согласия. Поскольку материалы не покидают устройство, большинство прав можно реализовать непосредственно в Приложении. Если речь идёт о данных у рекламных партнёров, мы поможем направить запрос нужному адресату.
-
 CCPA/CPRA (Калифорния): право на получение информации и удаление, а также право отказаться от «продажи» или «передачи» данных. Мы не продаём персональные данные. Раскрытие рекламных идентификаторов рекламным платформам может считаться «передачей». От неё можно отказаться с помощью параметров, описанных в разделе 4.
-
-Мы отвечаем на запросы бесплатно, как правило, в течение одного месяца. Контакт: [EMAIL].
-
+Мы отвечаем на запросы бесплатно, как правило, в течение одного месяца. Контакт: chateengamedev@gmail.com.
 8. Международная передача данных
-
 Ваши материалы обрабатываются только на устройстве. Рекламные партнёры и хостинг-провайдер модели могут обрабатывать технические данные в США или других странах с применением гарантий, описанных в их политиках конфиденциальности (например, стандартных договорных положений).
-
 9. Безопасность
-
 Материалы хранятся в изолированном закрытом хранилище Приложения. Для передачи по сети (загрузка модели, реклама, формы согласия) используется TLS. На нашей стороне нет паролей или учётных записей, которые могли бы быть скомпрометированы.
-
 10. Изменения этой политики
-
 Мы можем обновлять эту политику. Новая версия с обновлённой датой будет опубликована на этой странице. Существенные изменения будут особо отмечены в Приложении. Продолжая пользоваться Приложением после изменений, вы принимаете их.
-
 11. Контактные данные
-
-[chetin] · [36001 / iraq] · [CHATEENGAMEDEV@gmail.com] · [https://github.com/cxm6/Scholara-privacy-policy]
-
+chetin · 36001, Iraq · chateengamedev@gmail.com · https://github.com/cxm6/Scholara-privacy-policy/blob/main/privacy-policy
 По вопросам конфиденциальности рекламы вы также можете обратиться в Unity через https://unity.com/legal/privacy-policy.
-
 Japanese · 日本語
-
 Scholara プライバシーポリシー
-
-最終更新日：2026年11月28日
-
-Scholara（以下「本アプリ」）は、[chetin] が運営する Android・iOS 向けの学習支援アプリです。本ポリシーでは、本アプリをご利用の際に処理される情報、その利用目的、および利用者が選択できる事項について説明します。
-
+最終更新日：2026年12月7日
+Scholara（以下「本アプリ」）は、chetin が運営する Android・iOS 向けの学習支援アプリです。本ポリシーでは、本アプリをご利用の際に処理される情報、その利用目的、および利用者が選択できる事項について説明します。
 概要
-
 学習内容は端末内に保管されます。ノート、暗記カード、チャット、PDF、写真の保存と処理は端末内で行われます。当方は、利用者のコンテンツを受信するサーバーを運営していません。
-
 AI チューターはスマートフォン上で動作します。質問や写真は端末内のモデルで分析され、当方やクラウド型 AI サービスにアップロードされることはありません。
-
 アカウントはありません。氏名、メールアドレス、支払情報の入力を求めることもありません。
-
 広告により、本アプリを無料で提供しています。広告配信の仲介には Unity LevelPlay を利用しています。広告パートナーは、第3項のとおり、端末と広告への反応に関する限られたデータを受け取ります。パーソナライズ広告は、利用者が同意した場合に限り表示されます。
-
 プライバシーに関する選択は、本アプリの「設定 → プライバシーの選択」からいつでも見直せます。
-
 1. 処理する情報
-
 1.1 利用者が作成するコンテンツ（端末内のみ）。ノート、公式集、暗記カード、クイズやチャレンジの結果、端末内の AI との会話、取り込んだ PDF、スキャンした宿題の画像、学習タイマーや進捗の記録は、端末上の本アプリ専用の保存領域に保管されます。当方に送信されることはありません。
-
 1.2 写真および書類。カメラと写真ライブラリへのアクセスは、利用者が選択した宿題のページを取り込むためにのみ使用します。文字の抽出と解説の生成は端末内の機械学習モデルが行います。画像と抽出された文字が端末の外に出ることはありません。
-
-1.3 AI モデルのダウンロード。AI 機能を有効にするため、本アプリは [MODEL HOST、例：「当方のホスティング事業者 / Hugging Face」] から機械学習モデルを一度ダウンロードします。その際、ホスティング事業者は通常の技術ログ（IP アドレス、端末・OS の種類、タイムスタンプ）を処理します。ログに利用者のコンテンツは含まれません。
-
+1.3 AIモデルのダウンロード。AIチューターのモデルのダウンロードを選択すると、ScholaraはHugging FaceからQwen2-VL-2B-Instructをダウンロードします。ダウンロード後は、インターネットに接続していないときも端末上でモデルが動作します。ファイルの配信にあたり、Hugging FaceはIPアドレス、端末とOSに関する情報、ダウンロードの日時を処理する場合があります。宿題の質問や写真、チューターの回答は端末内に留まります。
 1.4 当方が生成する識別子。インストールごとにランダムな識別子を端末上で生成し、保存します。識別子は氏名、メールアドレス、コンテンツのいずれとも紐付けられません。広告配信の仲介と、リワード広告の視聴完了の確認に使用します。
-
 1.5 広告 SDK が収集する情報。端末の機種、OS のバージョン、IP アドレス（おおよその位置を推定するため）、広告識別子（Android の Google 広告 ID、iOS では App Tracking Transparency で許可した場合に限り Apple の IDFA）、広告への反応（表示、クリック、リワード）、および診断情報です。第3項をご覧ください。
-
 1.6 同意および設定に関するデータ。プライバシーに関する選択（GDPR に基づく同意の状態やトラッキングの許可など）は、本アプリがその選択に従えるよう、端末内に保存されます。
-
-当方は、氏名、メールアドレス、電話番号、支払情報、GPS による正確な位置情報、連絡先、健康情報を収集しません。
-
+学習機能を利用するために、氏名、メールアドレス、電話番号、支払い情報を当方に提供する必要はありません。本アプリは、GPS による正確な位置情報、連絡先、健康データを収集しません。メールでお問い合わせいただいた場合は、返信のために、送信元のメールアドレスとご自身で送信された内容を受け取ります。
 2. 情報の利用目的
-
 可能な限り完全にオフラインで本アプリの機能を提供するため。
-
 利用者が有効にした端末内のリマインダーとタイマー通知を設定するため。
-
 広告の表示、表示頻度の制限、リワードの確認、および集計した形での広告効果の測定のため。
-
 利用者の同意に関する選択を尊重し、法令に従って記録するため。
-
 3. 広告および第三者のサービス
-
-本アプリには、以下の第三者の SDK が組み込まれています。各提供者は、自ら行うデータ処理について独立したデータ管理者として行動します。
-
+Scholaraは、以下の広告ツール、Appleのフレームワーク、モデルファイルのホスティングサービスを利用しています。広告事業者は、自らの目的で行うデータ処理について、それぞれ独立した管理者として責任を負います。
 Unity LevelPlay メディエーション（Unity / ironSource）は、インタースティシャル広告、リワード広告、バナー広告を配信し、1.5 に記載したデータを収集します。ポリシー：https://unity.com/legal/privacy-policy
-
 UnityAds アダプター（Unity Technologies）は、LevelPlay 内の広告ネットワークに接続します。ポリシー：https://unity.com/legal/privacy-policy
-
 Google Mobile Ads（AdMob）アダプターおよび Google User Messaging Platform（UMP）（iOS 版）は、広告の配信、および欧州経済領域（EEA）・英国向けの同意フォームの表示に使用されます。ポリシー：https://policies.google.com/privacy
-
 Apple SKAdNetwork / AdServices（iOS）は、プライバシーに配慮し、広告への成果の帰属を集計形式で測定します。利用者単位のデータが当方に共有されることはありません。
-
-[MODEL HOST] は、端末内で使用する AI モデルのファイルをダウンロード用にホストします。ポリシー：[LINK]
-
+モデルファイルはHugging Faceが配信します。ダウンロードのリクエストの取り扱いについては、同社のプライバシーポリシーをご覧ください。 https://huggingface.co/privacy
+Qwenは、Apache License 2.0に基づいてQwen2-VL-2B-Instructを公開しています。 Copyright 2024 Alibaba Cloud. https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct/blob/main/LICENSE
 広告パートナーは、その配信先のネットワークとデータを共有する場合があります。最新の一覧は Unity のプライバシー関連文書で確認できます。当方は、利用者をプロファイリングする第三者の解析用 SDK やクラッシュ報告用 SDK を組み込んでいません。
-
 4. 同意および利用者の選択
-
+Scholaraを初めて開くと、本ポリシーを読むことができ、内容を確認してから同意できます。広告に関する同意とiOSのトラッキングの許可は、それぞれ別に選択できます。
 EEA・英国・スイス：パーソナライズ広告の表示前に Google UMP の同意フォームが表示されます。同意は「設定 → プライバシーの選択」からいつでも撤回・変更できます。
-
 iOS：トラッキングには、App Tracking Transparency の確認画面で利用者の許可が必要です。許可しない場合は、コンテンツの文脈に応じた広告のみが配信されます。
-
 Android：システム設定で広告のパーソナライズを無効にし、広告 ID をリセットできます。
-
 リワード広告の視聴は常に任意です。基本機能の利用に広告の視聴が必要になることはありません。
-
 通知は本アプリまたはシステム設定で無効にできます。
-
 5. お子さまについて
-
 本アプリは、13歳以上の学生および一般の利用者を対象としています。13歳未満のお子さまを対象としておらず、13歳未満と知りながら個人情報を収集することもありません。13歳未満のお子さまが広告パートナーなどを介して個人情報を提供したと思われる場合は、ご連絡ください。削除をお手伝いします。
-
 6. データの保持および削除
-
 コンテンツは、本アプリ内で削除するか、本アプリをアンインストールするまで端末に残ります。アンインストールすると、インストール識別子、同意記録、ダウンロードした AI モデルを含むすべてのローカルデータが削除されます。当方のサーバーにはコピーがないため、遠隔でコンテンツを取り出したり、復元したり、削除したりすることはできません。端末上で管理してください。広告パートナーは各自のポリシーに従ってデータを保持します。
-
 7. 法令上の権利
-
 GDPR（EEA・英国）：アクセス、訂正、消去、処理の制限、データポータビリティ、異議申立て、同意撤回の権利があります。コンテンツは端末の外に出ないため、ほとんどの権利は本アプリ内で直接行使できます。広告パートナーが保有するデータについては、適切な窓口への請求をお手伝いします。
-
 CCPA/CPRA（カリフォルニア州）：知る権利、削除を求める権利、および「販売」または「共有」を拒否する権利があります。当方は個人情報を販売しません。広告プラットフォームへの広告識別子の開示は「共有」に該当する場合があります。第4項の選択肢を利用して拒否できます。
-
-請求には無料で、通常1か月以内に回答します。連絡先：[EMAIL]。
-
+請求には無料で、通常1か月以内に回答します。連絡先：chateengamedev@gmail.com。
 8. 国際移転
-
 コンテンツは利用者の端末上でのみ処理されます。広告パートナーおよびモデルのホスティング事業者は、それぞれのプライバシーポリシーに記載された保護措置（標準契約条項など）のもと、米国その他の国で技術データを処理する場合があります。
-
 9. セキュリティ
-
 コンテンツは本アプリ専用の隔離された保存領域（サンドボックス）に保管されます。ネットワーク通信（モデルのダウンロード、広告、同意フォーム）には TLS を使用します。当方には、不正アクセスの対象となるパスワードやアカウントはありません。
-
 10. 本ポリシーの変更
-
 当方は本ポリシーを更新することがあります。最新版は更新日とともにこのページに掲載し、重要な変更は本アプリ内で目立つようにお知らせします。変更後も利用を続けた場合、その変更に同意したものとみなされます。
-
 11. お問い合わせ
-
-[chetin] · [36001 / iraq] · [CHATEENGAMEDEV@gmail.com] · [https://github.com/cxm6/Scholara-privacy-policy]
-
+chetin · 36001, Iraq · chateengamedev@gmail.com · https://github.com/cxm6/Scholara-privacy-policy/blob/main/privacy-policy
 広告に関するプライバシーについては、https://unity.com/legal/privacy-policy から Unity にお問い合わせいただくこともできます。
-
+Ukrainian · Українська
+Політика конфіденційності Scholara
+Оновлено 7 грудня 2026 року
+Scholara — мобільний застосунок для навчання на Android та iOS. Його оператор — chetin. Ця політика пояснює, які дані обробляються, коли ви користуєтеся застосунком, для чого їх використовують і які налаштування вам доступні.
+Коротко про головне
+Ваші навчальні матеріали залишаються на вашому пристрої. Нотатки, картки, чати, PDF-файли та фотографії зберігаються й обробляються локально. Наші сервери не отримують вашого вмісту.
+ШІ-репетитор працює на вашому телефоні. Модель аналізує запитання та фотографії безпосередньо на пристрої. Застосунок не надсилає їх нам або до хмарних сервісів ШІ.
+Обліковий запис не потрібен. Ми не просимо вказувати ім’я, електронну адресу чи платіжні реквізити.
+Завдяки рекламі застосунок залишається безкоштовним. Для показу реклами ми використовуємо платформу Unity LevelPlay. Рекламні партнери отримують обмежені дані про пристрій і взаємодію з рекламою, описані в розділі 3. Персоналізовану рекламу показують лише за вашою згодою.
+Ви можете будь-коли переглянути свій вибір у застосунку. Відкрийте «Налаштування» → «Параметри конфіденційності» (Settings → Privacy Choices).
+1. Які дані ми обробляємо
+1.1 Матеріали, які ви створюєте. Нотатки, аркуші з формулами, навчальні картки, результати тестів і випробувань, розмови з ШІ-репетитором, імпортовані PDF-файли, скани домашніх завдань, записи таймера навчання та дані про ваші успіхи зберігаються у приватному сховищі застосунку на пристрої й не передаються нам.
+1.2 Фотографії та документи. Застосунок використовує доступ до камери й фототеки лише для імпорту вибраних вами сторінок домашнього завдання. Модель на пристрої розпізнає текст і готує пояснення. Зображення та розпізнаний текст залишаються на пристрої.
+1.3 Завантаження моделі ШІ. Якщо ви вирішите завантажити модель ШІ-репетитора, Scholara завантажить Qwen2-VL-2B-Instruct із Hugging Face. Після завантаження модель працює на вашому пристрої навіть без інтернету. Щоб передати файл, Hugging Face може обробляти вашу IP-адресу, відомості про пристрій і його операційну систему, а також час завантаження. Ваші запитання щодо домашніх завдань, фотографії та відповіді репетитора залишаються на пристрої.
+1.4 Ідентифікатор, який ми створюємо. Для кожного встановлення застосунок генерує випадковий ідентифікатор і зберігає його на пристрої. Він не пов’язаний з ім’ям, електронною адресою чи вмістом. Його використовують для роботи рекламної платформи та для підтвердження завершених переглядів реклами з винагородою.
+1.5 Дані, які збирають рекламні модулі (SDK). До них належать модель пристрою, версія операційної системи, IP-адреса для визначення приблизного місцеперебування, рекламні ідентифікатори (Google Advertising ID на Android та Apple IDFA на iOS, останній лише з вашого дозволу через App Tracking Transparency), дані про покази реклами, натискання й винагороди, а також діагностичні дані. Докладніше див. у розділі 3.
+1.6 Згода й налаштування. Ваші налаштування конфіденційності, зокрема статус згоди за GDPR і дозвіл на відстеження, зберігаються на пристрої, щоб застосунок міг враховувати ваш вибір.
+Ви можете користуватися навчальними функціями, не надаючи нам імені, електронної адреси, номера телефону чи платіжних даних. Застосунок не збирає точних GPS-координат, контактів або даних про здоров’я. Якщо ви напишете нам електронною поштою, ми отримаємо вашу адресу й те, що ви вирішите надіслати, щоб відповісти вам.
+2. Як використовуються дані
+Для роботи функцій застосунку, за можливості повністю офлайн.
+Для планування локальних нагадувань і сповіщень таймера, які ви вмикаєте.
+Для показу реклами, обмеження частоти показів, перевірки права на винагороду й оцінювання ефективності реклами за зведеними даними.
+Для врахування та фіксації вашого вибору щодо згоди відповідно до вимог законодавства.
+3. Реклама та сторонні сервіси
+Scholara використовує наведені нижче рекламні інструменти, програмні засоби Apple та сервіс, з якого завантажується модель. Постачальники реклами діють як незалежні контролери даних, які обробляють для власних цілей.
+Платформа Unity LevelPlay (Unity / ironSource) показує повноекранну й банерну рекламу, а також рекламу з винагородою. Вона збирає дані, перелічені в пункті 1.5. Політика конфіденційності: https://unity.com/legal/privacy-policy
+Адаптер UnityAds (Unity Technologies) підключає рекламну мережу до LevelPlay. Політика конфіденційності: https://unity.com/legal/privacy-policy
+У версії для iOS адаптер Google Mobile Ads (AdMob) забезпечує показ реклами, а Google User Messaging Platform (UMP) відображає форму згоди для користувачів із Європейської економічної зони та Великої Британії. Політика конфіденційності: https://policies.google.com/privacy
+Apple SKAdNetwork / AdServices (iOS) надають узагальнені дані про результати реклами зі збереженням конфіденційності. Ми не отримуємо даних про окремих користувачів.
+Hugging Face зберігає файли моделі. У політиці конфіденційності сервісу пояснено, як він обробляє запити на завантаження. https://huggingface.co/privacy
+Qwen публікує Qwen2-VL-2B-Instruct за ліцензією Apache версії 2.0. Copyright 2024 Alibaba Cloud. https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct/blob/main/LICENSE
+Рекламні партнери можуть передавати дані рекламним мережам, з якими співпрацюють. Актуальний перелік наведено в документації Unity щодо конфіденційності. Ми не використовуємо сторонніх модулів аналітики або звітів про збої, які створюють профілі користувачів.
+4. Згода й доступні вам налаштування
+Під час першого запуску Scholara ви можете прочитати цю політику, перш ніж прийняти її. Згода на рекламу й дозвіл на відстеження в iOS — це окремі рішення.
+У Європейській економічній зоні, Великій Британії та Швейцарії перед показом персоналізованої реклами з’являється форма згоди Google UMP. Ви можете будь-коли відкликати або змінити згоду в розділі «Налаштування» → «Параметри конфіденційності».
+На iOS відстеження потребує вашого дозволу через системний запит App Tracking Transparency. Якщо ви відмовите, показуватиметься лише контекстна реклама.
+На Android ви можете вимкнути персоналізацію реклами й скинути рекламний ідентифікатор у системних налаштуваннях.
+Перегляд реклами з винагородою завжди добровільний. Для користування основними функціями переглядати рекламу не потрібно.
+Сповіщення можна вимкнути в застосунку або в системних налаштуваннях.
+5. Діти
+Застосунок призначений для учнів і студентів віком від 13 років та інших користувачів. Він не орієнтований на дітей до 13 років, і ми свідомо не збираємо їхніх персональних даних. Якщо ви вважаєте, що дитина до 13 років надала персональні дані, наприклад через рекламного партнера, зв’яжіться з нами, і ми допоможемо з їх видаленням.
+6. Зберігання та видалення даних
+Ваші матеріали залишаються на пристрої, доки ви не видалите їх у застосунку або не видалите сам застосунок. Видалення застосунку стирає всі його локальні дані, зокрема ідентифікатор встановлення, записи про згоду та завантажену модель ШІ. На наших серверах немає копій, тому ми не можемо отримати, відновити чи видалити ваші матеріали віддалено. Ви можете керувати ними безпосередньо на пристрої. Рекламні партнери зберігають дані відповідно до власних політик.
+7. Ваші права
+За GDPR у Європейській економічній зоні та Великій Британії ви маєте право на доступ до даних, їх виправлення, видалення й перенесення, обмеження обробки, заперечення проти обробки та відкликання згоди. Оскільки ваші матеріали залишаються на пристрої, більшістю цих прав можна скористатися безпосередньо в застосунку. Якщо дані зберігає рекламний партнер, ми допоможемо скерувати ваш запит.
+За законами Каліфорнії CCPA/CPRA ви маєте право знати, які персональні дані про вас зібрано, вимагати їх видалення та відмовитися від їх «продажу» або «передавання» (sharing). Ми не продаємо персональні дані. Надання рекламних ідентифікаторів рекламним платформам може вважатися «передаванням» у значенні цих законів. Щоб відмовитися, скористайтеся налаштуваннями, описаними в розділі 4.
+Ми відповідаємо на запити безкоштовно, зазвичай протягом одного місяця. Пишіть на chateengamedev@gmail.com.
+8. Міжнародне передавання даних
+Ваші матеріали обробляються лише на пристрої. Рекламні партнери й сервіс, на якому розміщено модель, можуть обробляти технічні дані у США або інших країнах із застосуванням гарантій, описаних у їхніх політиках конфіденційності, зокрема стандартних договірних положень.
+9. Безпека
+Ваші матеріали зберігаються в ізольованому приватному сховищі застосунку. Для мережевих з’єднань під час завантаження моделі, показу реклами й форм згоди використовується протокол TLS. Ми не зберігаємо облікових записів або паролів користувачів на своїх серверах.
+10. Зміни до цієї політики
+Ми можемо оновлювати цю політику. Нова версія з датою оновлення з’явиться на цій сторінці. Про істотні зміни ми повідомимо в застосунку. Якщо ви продовжуєте користуватися застосунком після внесення змін, ви їх приймаєте.
+11. Контактні дані
+chetin · 36001, Ірак · chateengamedev@gmail.com · https://github.com/cxm6/Scholara-privacy-policy/blob/main/privacy-policy
+З питань конфіденційності реклами ви також можете звернутися до Unity. https://unity.com/legal/privacy-policy
 Spanish · Español
-
 Política de privacidad de Scholara
-
-Última actualización: 28/11/2026
-
-Scholara (la «Aplicación») es una herramienta móvil de apoyo al estudio para Android e iOS, gestionada por [chetin]. Esta política explica qué información se trata cuando utilizas la Aplicación, cómo se utiliza y qué opciones tienes.
-
+Última actualización: 7 de diciembre de 2026
+Scholara (la «Aplicación») es una herramienta móvil de apoyo al estudio para Android e iOS, gestionada por chetin. Esta política explica qué información se trata cuando utilizas la Aplicación, cómo se utiliza y qué opciones tienes.
 Resumen
-
 Tus trabajos escolares permanecen en tu dispositivo. Las notas, las tarjetas de repaso, los chats, los archivos PDF y las fotos se almacenan y procesan localmente. No gestionamos servidores que reciban tu contenido.
-
 El tutor de IA funciona en tu teléfono. Un modelo en el dispositivo analiza tus preguntas y fotos. Nunca se envían a nosotros ni a ningún servicio de IA en la nube.
-
 No hay cuentas. No te pedimos tu nombre, correo electrónico ni datos de pago.
-
 Los anuncios permiten ofrecer la Aplicación de forma gratuita. Utilizamos la mediación publicitaria de Unity LevelPlay. Los socios publicitarios reciben datos limitados sobre el dispositivo y las interacciones con los anuncios, según se describe en el apartado 3. Solo se muestran anuncios personalizados si has dado tu consentimiento.
-
 Puedes revisar tus preferencias en cualquier momento en la Aplicación, en Ajustes → Opciones de privacidad.
-
 1. Información que tratamos
-
 1.1 Contenido que creas (solo en el dispositivo). Las notas, hojas de fórmulas, tarjetas de repaso, resultados de cuestionarios y desafíos, conversaciones con la IA del dispositivo, archivos PDF importados, imágenes escaneadas de tareas y registros del temporizador de estudio y del progreso se guardan en el almacenamiento privado de la Aplicación en tu dispositivo y no se nos transmiten.
-
 1.2 Fotos y documentos. El acceso a la cámara y a la fototeca se utiliza únicamente para importar las páginas de tareas que elijas. Un modelo de aprendizaje automático del dispositivo extrae el texto y genera las explicaciones. Las imágenes y el texto extraído no salen del dispositivo.
-
-1.3 Descarga del modelo de IA. Para habilitar las funciones de IA, la Aplicación descarga una sola vez un modelo de aprendizaje automático desde [MODEL HOST, por ejemplo, «nuestro proveedor de alojamiento / Hugging Face»]. Durante la descarga, el proveedor trata registros técnicos habituales (dirección IP, tipo de dispositivo y sistema operativo, marca de tiempo). No incluyen contenido del usuario.
-
+1.3 Descarga del modelo de IA. Cuando eliges descargar el modelo del tutor de IA, Scholara descarga Qwen2-VL-2B-Instruct desde Hugging Face. Una vez descargado, el modelo funciona en tu dispositivo, incluso sin conexión. Para entregarte el archivo, Hugging Face puede tratar tu dirección IP, información sobre tu dispositivo y su sistema operativo, y la hora de la descarga. Tus preguntas sobre las tareas, tus fotos y las respuestas del tutor permanecen en tu dispositivo.
 1.4 Identificadores que creamos. En tu dispositivo se genera y almacena un identificador aleatorio por instalación que no está vinculado a ningún nombre, correo electrónico ni contenido. Se usa para la mediación publicitaria y para verificar que se ha completado la visualización de anuncios con recompensa.
-
 1.5 Información que recogen los kits de desarrollo de software (SDK) publicitarios. Modelo del dispositivo, versión del sistema operativo, dirección IP (para estimar la ubicación aproximada), identificadores publicitarios (ID de publicidad de Google en Android e IDFA de Apple en iOS solo con tu permiso a través de App Tracking Transparency), interacciones con anuncios (impresiones, clics, recompensas) y datos de diagnóstico. Consulta el apartado 3.
-
 1.6 Datos de consentimiento y configuración. Tus preferencias de privacidad (por ejemplo, el estado de tu consentimiento conforme al RGPD o el permiso de seguimiento) se guardan localmente para que la Aplicación pueda respetarlas.
-
-No recogemos nombres, direcciones de correo electrónico, números de teléfono, datos de pago, ubicación GPS precisa, contactos ni datos de salud.
-
+Puedes utilizar las funciones de estudio sin darnos tu nombre, dirección de correo electrónico, número de teléfono ni datos de pago. La aplicación no recopila tu ubicación GPS precisa, tus contactos ni tus datos de salud. Si nos escribes por correo electrónico, recibimos tu dirección y la información que decidas enviarnos para poder responderte.
 2. Cómo utilizamos la información
-
 Para ofrecer las funciones de la Aplicación, íntegramente sin conexión cuando sea posible.
-
 Para programar los recordatorios locales y las notificaciones del temporizador que actives.
-
 Para mostrar anuncios, limitar la frecuencia de exposición, validar recompensas y medir el rendimiento publicitario de forma agregada.
-
 Para respetar y registrar tus decisiones sobre el consentimiento conforme a la ley.
-
 3. Publicidad y servicios de terceros
-
-La Aplicación integra los siguientes SDK de terceros. Sus proveedores actúan como responsables independientes del tratamiento de los datos que tratan por cuenta propia.
-
+Scholara utiliza las herramientas publicitarias, los frameworks de Apple y el servicio de alojamiento de archivos del modelo que se indican a continuación. Los proveedores de publicidad son responsables independientes de los datos que tratan para sus propios fines.
 La mediación de Unity LevelPlay (Unity / ironSource) sirve anuncios intersticiales, anuncios con recompensa y banners, y recoge los datos descritos en el punto 1.5. Política: https://unity.com/legal/privacy-policy
-
 El adaptador de UnityAds (Unity Technologies) conecta con una red publicitaria dentro de LevelPlay. Política: https://unity.com/legal/privacy-policy
-
 El adaptador de Google Mobile Ads (AdMob) y Google User Messaging Platform (UMP), en la versión para iOS, permiten servir anuncios y presentar el formulario de consentimiento para el EEE y el Reino Unido. Política: https://policies.google.com/privacy
-
 Apple SKAdNetwork / AdServices (iOS) permite la atribución publicitaria de forma agregada y preserva la privacidad. No se comparten con nosotros datos a nivel de usuario.
-
-[MODEL HOST] aloja el archivo del modelo de IA que se descarga para su uso en el dispositivo. Política: [LINK]
-
+Hugging Face aloja los archivos del modelo. Su política de privacidad explica cómo gestiona las solicitudes de descarga. https://huggingface.co/privacy
+Qwen publica Qwen2-VL-2B-Instruct bajo la licencia Apache, versión 2.0. Copyright 2024 Alibaba Cloud. https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct/blob/main/LICENSE
 Los socios publicitarios pueden compartir datos con sus propias redes de distribución. Puedes consultar la lista actualizada en la documentación de privacidad de Unity. No integramos SDK de terceros de análisis ni de informes de fallos que elaboren perfiles de usuarios.
-
 4. Consentimiento y opciones
-
+Al abrir Scholara por primera vez, puedes leer esta política antes de aceptarla. El consentimiento publicitario y el permiso de rastreo de iOS se gestionan por separado.
 EEE / Reino Unido / Suiza: antes de mostrar publicidad personalizada, se presenta un formulario de consentimiento de Google UMP. Puedes retirar o cambiar tu consentimiento en cualquier momento en Ajustes → Opciones de privacidad.
-
 iOS: el seguimiento requiere tu permiso mediante el aviso de App Tracking Transparency. Si lo deniegas, solo se muestran anuncios contextuales.
-
 Android: puedes desactivar la personalización de anuncios y restablecer tu ID de publicidad en los ajustes del sistema.
-
 Los anuncios con recompensa son siempre opcionales. Las funciones básicas nunca requieren ver un anuncio.
-
 Puedes desactivar las notificaciones en la Aplicación o en los ajustes del sistema.
-
 5. Menores
-
 La Aplicación está destinada a estudiantes de 13 años en adelante y al público general. No está dirigida a menores de 13 años y no recogemos a sabiendas información personal de ellos. Si crees que un menor de 13 años ha facilitado información personal, por ejemplo a través de un socio publicitario, ponte en contacto con nosotros y ayudaremos a eliminarla.
-
 6. Conservación y eliminación de datos
-
 Tu contenido permanece en tu dispositivo hasta que lo elimines en la Aplicación o desinstales la Aplicación. Al desinstalarla se eliminan todos los datos locales, incluidos el identificador de instalación, los registros de consentimiento y el modelo de IA descargado. Como no existen copias en nuestros servidores, no podemos acceder a tu contenido, restaurarlo ni eliminarlo de forma remota. Debes gestionarlo desde tu dispositivo. Los socios publicitarios conservan los datos conforme a sus propias políticas.
-
 7. Tus derechos legales
-
 RGPD (EEE/Reino Unido): derechos de acceso, rectificación, supresión, limitación del tratamiento, portabilidad, oposición y retirada del consentimiento. Como el contenido nunca sale de tu dispositivo, la mayoría de los derechos se ejercen directamente en la Aplicación. Si los datos están en poder de socios publicitarios, te ayudaremos a dirigir tu solicitud al destinatario adecuado.
-
 CCPA/CPRA (California): derecho a saber y a solicitar la eliminación, así como a rechazar la «venta» o el «intercambio» de información. No vendemos información personal. Comunicar identificadores publicitarios a plataformas de publicidad puede constituir un «intercambio». Puedes rechazarlo mediante las opciones del apartado 4.
-
-Respondemos a las solicitudes gratuitamente, por lo general en el plazo de un mes. Contacto: [EMAIL].
-
+Respondemos a las solicitudes gratuitamente, por lo general en el plazo de un mes. Contacto: chateengamedev@gmail.com.
 8. Transferencias internacionales
-
 Tu contenido se trata únicamente en tu dispositivo. Los socios publicitarios y el proveedor que aloja el modelo pueden tratar datos técnicos en Estados Unidos u otros países con las garantías descritas en sus políticas de privacidad (por ejemplo, cláusulas contractuales tipo).
-
 9. Seguridad
-
 El contenido se guarda en el almacenamiento privado y aislado de la Aplicación. Las transferencias de red (descarga del modelo, anuncios y formularios de consentimiento) utilizan TLS. Por nuestra parte, no hay contraseñas ni cuentas que puedan verse comprometidas.
-
 10. Cambios en esta política
-
 Podemos actualizar esta política. La nueva versión se publicará en esta página con la fecha actualizada. Los cambios importantes se destacarán en la Aplicación. Si sigues utilizándola tras los cambios, se entenderá que los aceptas.
-
 11. Contacto
-
-[chetin] · [36001 / iraq] · [CHATEENGAMEDEV@gmail.com] · [https://github.com/cxm6/Scholara-privacy-policy]
-
+chetin · 36001, Iraq · chateengamedev@gmail.com · https://github.com/cxm6/Scholara-privacy-policy/blob/main/privacy-policy
 Para cuestiones de privacidad publicitaria, también puedes ponerte en contacto con Unity a través de https://unity.com/legal/privacy-policy.
-
 Italian · Italiano
-
 Informativa sulla privacy di Scholara
-
-Ultimo aggiornamento: 28/11/2026
-
-Scholara (l’«App») è un’applicazione mobile di supporto allo studio per Android e iOS, gestita da [chetin]. Questa informativa spiega quali informazioni vengono trattate quando usi l’App, come vengono utilizzate e quali scelte hai a disposizione.
-
+Ultimo aggiornamento: 7 dicembre 2026
+Scholara (l’«App») è un’applicazione mobile di supporto allo studio per Android e iOS, gestita da chetin. Questa informativa spiega quali informazioni vengono trattate quando usi l’App, come vengono utilizzate e quali scelte hai a disposizione.
 In breve
-
 Il materiale scolastico rimane sul tuo dispositivo. Appunti, schede di ripasso, chat, PDF e foto vengono archiviati ed elaborati localmente. Non gestiamo server che ricevono i tuoi contenuti.
-
 Il tutor IA funziona sul tuo telefono. Un modello sul dispositivo analizza le domande e le foto, che non vengono mai caricate sui nostri sistemi né su servizi di IA in cloud.
-
 Non ci sono account. Non ti chiediamo nome, indirizzo e-mail o dati di pagamento.
-
 La pubblicità permette di offrire l’App gratuitamente. Utilizziamo il servizio di mediazione pubblicitaria Unity LevelPlay. I partner pubblicitari ricevono dati limitati sul dispositivo e sulle interazioni con gli annunci, come descritto nella sezione 3. Gli annunci personalizzati vengono mostrati solo se hai dato il consenso.
-
 Puoi rivedere le tue scelte in qualsiasi momento nell’App, in Impostazioni → Scelte sulla privacy.
-
 1. Informazioni che trattiamo
-
 1.1 Contenuti che crei (solo sul dispositivo). Appunti, formulari, schede di ripasso, risultati di quiz e sfide, conversazioni con l’IA sul dispositivo, PDF importati, scansioni dei compiti e registrazioni del timer di studio e dei progressi sono conservati nello spazio di archiviazione privato dell’App sul tuo dispositivo e non ci vengono trasmessi.
-
 1.2 Foto e documenti. L’accesso alla fotocamera e alla libreria fotografica serve soltanto a importare le pagine dei compiti che selezioni. Un modello di apprendimento automatico sul dispositivo estrae il testo e genera le spiegazioni. Le immagini e il testo estratto non lasciano il dispositivo.
-
-1.3 Download del modello di IA. Per attivare le funzioni di IA, l’App scarica una sola volta un modello di apprendimento automatico da [MODEL HOST, ad es. «il nostro fornitore di hosting / Hugging Face»]. Durante il download, il fornitore tratta i consueti registri tecnici (indirizzo IP, tipo di dispositivo e sistema operativo, data e ora). Non includono contenuti dell’utente.
-
+1.3 Download del modello di IA. Quando scegli di scaricare il modello del tutor di IA, Scholara scarica Qwen2-VL-2B-Instruct da Hugging Face. Dopo il download, il modello funziona sul tuo dispositivo anche senza connessione. Per fornire il file, Hugging Face può trattare il tuo indirizzo IP, informazioni sul dispositivo e sul sistema operativo e l’orario del download. Le domande sui compiti, le foto e le risposte del tutor rimangono sul tuo dispositivo.
 1.4 Identificativi che creiamo. Sul dispositivo viene generato e conservato un identificativo casuale per ogni installazione, non collegato a nomi, indirizzi e-mail o contenuti. Serve alle operazioni di mediazione pubblicitaria e a verificare il completamento della visione degli annunci con premio.
-
 1.5 Informazioni raccolte dagli SDK pubblicitari. Modello del dispositivo, versione del sistema operativo, indirizzo IP (per stimare la posizione approssimativa), identificativi pubblicitari (ID pubblicità di Google su Android e IDFA di Apple su iOS solo con la tua autorizzazione tramite App Tracking Transparency), interazioni con gli annunci (impressioni, clic, premi) e dati diagnostici. Vedi la sezione 3.
-
 1.6 Dati relativi al consenso e alle impostazioni. Le tue scelte sulla privacy (ad esempio lo stato del consenso ai sensi del GDPR e l’autorizzazione al tracciamento) sono salvate localmente affinché l’App possa rispettarle.
-
-Non raccogliamo nomi, indirizzi e-mail, numeri di telefono, dati di pagamento, posizione GPS precisa, contatti o dati sanitari.
-
+Puoi usare le funzioni di studio senza comunicarci il tuo nome, il tuo indirizzo e-mail, il tuo numero di telefono o i tuoi dati di pagamento. L’app non raccoglie la tua posizione GPS precisa, i tuoi contatti o i tuoi dati sanitari. Se ci scrivi per e-mail, riceviamo il tuo indirizzo e le informazioni che scegli di inviarci per poterti rispondere.
 2. Come vengono utilizzate le informazioni
-
 Per fornire le funzionalità dell’App, interamente offline ove possibile.
-
 Per programmare i promemoria locali e le notifiche del timer che attivi.
-
 Per mostrare annunci, limitare la frequenza di visualizzazione, convalidare i premi e misurare il rendimento pubblicitario in forma aggregata.
-
 Per rispettare e registrare le tue scelte di consenso come richiesto dalla legge.
-
 3. Pubblicità e servizi di terzi
-
-L’App integra i seguenti kit di sviluppo software (SDK) di terzi. I fornitori operano come titolari autonomi del trattamento per le rispettive attività.
-
+Scholara utilizza gli strumenti pubblicitari, i framework Apple e il servizio di hosting dei file del modello descritti di seguito. I fornitori di servizi pubblicitari agiscono come titolari autonomi del trattamento per i dati che trattano per finalità proprie.
 La mediazione pubblicitaria Unity LevelPlay (Unity / ironSource) pubblica annunci interstitial, annunci con premio e banner e raccoglie i dati descritti al punto 1.5. Informativa: https://unity.com/legal/privacy-policy
-
 L’adattatore UnityAds (Unity Technologies) collega una rete pubblicitaria all’interno di LevelPlay. Informativa: https://unity.com/legal/privacy-policy
-
 L’adattatore Google Mobile Ads (AdMob) e Google User Messaging Platform (UMP), nella versione per iOS, consentono di pubblicare annunci e presentare il modulo di consenso per il SEE e il Regno Unito. Informativa: https://policies.google.com/privacy
-
 Apple SKAdNetwork / AdServices (iOS) consente l’attribuzione pubblicitaria in forma aggregata tutelando la privacy. Non vengono condivisi con noi dati sui singoli utenti.
-
-[MODEL HOST] ospita il file del modello di IA da scaricare per l’uso sul dispositivo. Informativa: [LINK]
-
+Hugging Face ospita i file del modello. La sua informativa sulla privacy spiega come vengono gestite le richieste di download. https://huggingface.co/privacy
+Qwen pubblica Qwen2-VL-2B-Instruct con licenza Apache, versione 2.0. Copyright 2024 Alibaba Cloud. https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct/blob/main/LICENSE
 I partner pubblicitari possono condividere dati con le rispettive reti a valle. Un elenco aggiornato è disponibile nella documentazione di Unity sulla privacy. Non integriamo SDK di terzi per analisi o segnalazioni di arresti anomali che profilino gli utenti.
-
 4. Consenso e scelte a tua disposizione
-
+Al primo avvio di Scholara puoi leggere questa informativa prima di accettarla. Il consenso alla pubblicità e il permesso di tracciamento di iOS sono scelte separate.
 SEE / Regno Unito / Svizzera: prima della pubblicità personalizzata viene mostrato un modulo di consenso Google UMP. Puoi revocare o modificare il consenso in qualsiasi momento in Impostazioni → Scelte sulla privacy.
-
 iOS: il tracciamento richiede la tua autorizzazione tramite la richiesta di App Tracking Transparency. Se neghi il permesso, vengono mostrati soltanto annunci contestuali.
-
 Android: puoi disattivare la personalizzazione degli annunci e reimpostare l’identificativo pubblicitario nelle impostazioni di sistema.
-
 Gli annunci con premio sono sempre facoltativi. Per utilizzare le funzioni principali non è mai necessario guardare un annuncio.
-
 Puoi disattivare le notifiche nell’App o nelle impostazioni di sistema.
-
 5. Minori
-
 L’App è destinata agli studenti dai 13 anni in su e al pubblico generale. Non è rivolta ai minori di 13 anni e non raccogliamo consapevolmente informazioni personali che li riguardano. Se ritieni che un minore di 13 anni abbia fornito informazioni personali, ad esempio tramite un partner pubblicitario, contattaci e ti aiuteremo a ottenerne la cancellazione.
-
 6. Conservazione e cancellazione dei dati
-
 I tuoi contenuti rimangono sul dispositivo finché non li elimini nell’App o disinstalli l’App. La disinstallazione rimuove tutti i dati locali, compresi l’identificativo di installazione, le registrazioni del consenso e il modello di IA scaricato. Poiché sui nostri server non esistono copie, non possiamo recuperare, ripristinare o eliminare i tuoi contenuti da remoto. Gestiscili dal dispositivo. I partner pubblicitari conservano i dati in base alle proprie informative.
-
 7. I tuoi diritti
-
 GDPR (SEE/Regno Unito): diritti di accesso, rettifica, cancellazione, limitazione del trattamento, portabilità, opposizione e revoca del consenso. Poiché i contenuti non lasciano il dispositivo, la maggior parte dei diritti si esercita direttamente nell’App. Per i dati detenuti dai partner pubblicitari, ti aiuteremo a indirizzare la richiesta al destinatario corretto.
-
 CCPA/CPRA (California): diritto di sapere e di ottenere la cancellazione, nonché di opporti alla «vendita» o alla «condivisione». Non vendiamo informazioni personali. La comunicazione degli identificativi pubblicitari alle piattaforme pubblicitarie può costituire «condivisione». Puoi opporti tramite le opzioni indicate nella sezione 4.
-
-Rispondiamo alle richieste gratuitamente, di norma entro un mese. Contatto: [EMAIL].
-
+Rispondiamo alle richieste gratuitamente, di norma entro un mese. Contatto: chateengamedev@gmail.com.
 8. Trasferimenti internazionali
-
 I tuoi contenuti vengono trattati solo sul tuo dispositivo. I partner pubblicitari e il fornitore di hosting del modello possono trattare dati tecnici negli Stati Uniti o in altri paesi, con le garanzie descritte nelle rispettive informative sulla privacy (ad esempio le clausole contrattuali tipo).
-
 9. Sicurezza
-
 I contenuti sono conservati nello spazio di archiviazione privato e isolato dell’App. I trasferimenti in rete (download del modello, annunci e moduli di consenso) utilizzano TLS. Da parte nostra non ci sono password o account che possano essere compromessi.
-
 10. Modifiche a questa informativa
-
 Possiamo aggiornare questa informativa. La nuova versione sarà pubblicata su questa pagina con la data aggiornata. Le modifiche sostanziali saranno evidenziate nell’App. Continuando a utilizzare l’App dopo le modifiche, le accetti.
-
 11. Contatti
-
-[chetin] · [36001 / iraq] · [CHATEENGAMEDEV@gmail.com] · [https://github.com/cxm6/Scholara-privacy-policy]
-
+chetin · 36001, Iraq · chateengamedev@gmail.com · https://github.com/cxm6/Scholara-privacy-policy/blob/main/privacy-policy
 Per questioni di privacy relative alla pubblicità puoi anche contattare Unity tramite https://unity.com/legal/privacy-policy.
-
 Hindi · हिन्दी
-
 Scholara की गोपनीयता नीति
-
-अंतिम अपडेट: 28/11/2026
-
-Scholara (“ऐप”) Android और iOS पर पढ़ाई में मदद करने वाला एक मोबाइल ऐप है, जिसका संचालन [chetin] करता है। यह नीति बताती है कि जब आप ऐप का इस्तेमाल करते हैं, तो कौन-सी जानकारी संसाधित की जाती है, उसका उपयोग कैसे होता है और आपके पास क्या विकल्प हैं।
-
+अंतिम अपडेट: 7 दिसंबर 2026
+Scholara (“ऐप”) Android और iOS पर पढ़ाई में मदद करने वाला एक मोबाइल ऐप है, जिसका संचालन chetin करता है। यह नीति बताती है कि जब आप ऐप का इस्तेमाल करते हैं, तो कौन-सी जानकारी संसाधित की जाती है, उसका उपयोग कैसे होता है और आपके पास क्या विकल्प हैं।
 एक नज़र में
-
 आपकी पढ़ाई की सामग्री आपके डिवाइस पर रहती है। नोट्स, फ़्लैशकार्ड, चैट, PDF और फ़ोटो आपके डिवाइस पर ही सहेजे और संसाधित किए जाते हैं। हम ऐसा कोई सर्वर नहीं चलाते जिस पर आपकी सामग्री भेजी जाती हो।
-
 AI ट्यूटर आपके फ़ोन पर चलता है। आपके सवालों और फ़ोटो का विश्लेषण डिवाइस पर मौजूद मॉडल करता है। इन्हें कभी हमारे पास या किसी क्लाउड-आधारित AI सेवा पर अपलोड नहीं किया जाता।
-
 कोई खाता नहीं बनाना पड़ता। हम आपका नाम, ईमेल पता या भुगतान संबंधी विवरण नहीं माँगते।
-
 विज्ञापनों की मदद से ऐप मुफ़्त रहता है। हम विज्ञापन मध्यस्थता के लिए Unity LevelPlay का उपयोग करते हैं। विज्ञापन साझेदारों को डिवाइस और विज्ञापनों के साथ आपकी सहभागिता से जुड़ा सीमित डेटा मिलता है, जिसका विवरण खंड 3 में है। वैयक्तिकृत विज्ञापन केवल आपकी सहमति मिलने पर दिखाए जाते हैं।
-
 आप ऐप में सेटिंग्स → गोपनीयता विकल्प पर जाकर किसी भी समय अपने विकल्पों की समीक्षा कर सकते हैं।
-
 1. हम कौन-सी जानकारी संसाधित करते हैं
-
 1.1 आपकी बनाई गई सामग्री (केवल डिवाइस पर)। नोट्स, सूत्रों की सूचियाँ, फ़्लैशकार्ड, क्विज़ और चुनौतियों के नतीजे, डिवाइस पर चलने वाले AI के साथ बातचीत, आयात की गई PDF फ़ाइलें, स्कैन किए गए होमवर्क की छवियाँ, पढ़ाई के टाइमर और प्रगति के रिकॉर्ड आपके डिवाइस पर ऐप के निजी स्टोरेज में रखे जाते हैं। ये हमें नहीं भेजे जाते।
-
 1.2 फ़ोटो और दस्तावेज़। कैमरे और फ़ोटो लाइब्रेरी का ऐक्सेस केवल आपके चुने हुए होमवर्क के पन्ने आयात करने के लिए इस्तेमाल होता है। डिवाइस पर चलने वाला मशीन लर्निंग मॉडल पन्नों से टेक्स्ट निकालता है और व्याख्याएँ तैयार करता है। छवियाँ और निकाला गया टेक्स्ट आपके डिवाइस से बाहर नहीं जाते।
-
-1.3 AI मॉडल डाउनलोड करना। AI सुविधाएँ चालू करने के लिए ऐप [MODEL HOST, जैसे “हमारा होस्टिंग प्रदाता / Hugging Face”] से एक बार मशीन लर्निंग मॉडल डाउनलोड करता है। डाउनलोड के दौरान होस्ट सामान्य तकनीकी लॉग संसाधित करता है (IP पता, डिवाइस और ऑपरेटिंग सिस्टम का प्रकार, तारीख और समय)। इनमें उपयोगकर्ता की कोई सामग्री शामिल नहीं होती।
-
+1.3 AI मॉडल डाउनलोड करना। जब आप AI ट्यूटर का मॉडल डाउनलोड करने का विकल्प चुनते हैं, तो Scholara, Hugging Face से Qwen2-VL-2B-Instruct डाउनलोड करता है। डाउनलोड के बाद मॉडल आपके डिवाइस पर चलता है और ऑफ़लाइन भी काम करता है। फ़ाइल उपलब्ध कराने के लिए Hugging Face आपका IP पता, आपके डिवाइस और ऑपरेटिंग सिस्टम की जानकारी तथा डाउनलोड का समय प्रोसेस कर सकता है। होमवर्क से जुड़े आपके सवाल, आपकी फ़ोटो और ट्यूटर के जवाब आपके डिवाइस पर ही रहते हैं।
 1.4 हमारे बनाए पहचानकर्ता। हर इंस्टॉलेशन के लिए आपके डिवाइस पर एक यादृच्छिक पहचानकर्ता बनाया और सहेजा जाता है। यह किसी नाम, ईमेल या सामग्री से जुड़ा नहीं होता। इसका उपयोग विज्ञापन मध्यस्थता के कामों और इस बात की पुष्टि के लिए होता है कि इनाम वाला विज्ञापन पूरा देखा गया है।
-
 1.5 विज्ञापन SDK द्वारा एकत्र की जाने वाली जानकारी। इसमें डिवाइस का मॉडल, ऑपरेटिंग सिस्टम का संस्करण, IP पता (अनुमानित स्थान जानने के लिए), विज्ञापन पहचानकर्ता (Android पर Google Advertising ID और iOS पर Apple IDFA केवल तभी जब आप App Tracking Transparency के ज़रिए अनुमति देते हैं), विज्ञापनों के साथ सहभागिता (विज्ञापन दिखने की संख्या, क्लिक, इनाम) और तकनीकी निदान संबंधी डेटा शामिल हैं। खंड 3 देखें।
-
 1.6 सहमति और सेटिंग्स का डेटा। आपके गोपनीयता विकल्प (जैसे GDPR के तहत सहमति की स्थिति और ट्रैकिंग की अनुमति) डिवाइस पर सहेजे जाते हैं ताकि ऐप उनका पालन कर सके।
-
-हम नाम, ईमेल पते, फ़ोन नंबर, भुगतान संबंधी डेटा, GPS से प्राप्त सटीक स्थान, संपर्क सूची या स्वास्थ्य संबंधी डेटा एकत्र नहीं करते।
-
+पढ़ाई से जुड़ी सुविधाओं का इस्तेमाल करने के लिए आपको अपना नाम, ईमेल पता, फ़ोन नंबर या भुगतान की जानकारी हमें देने की ज़रूरत नहीं है। ऐप आपकी सटीक GPS लोकेशन, संपर्क सूची या स्वास्थ्य संबंधी डेटा एकत्र नहीं करता। अगर आप हमें ईमेल भेजते हैं, तो जवाब देने के लिए हमें आपका ईमेल पता और वह जानकारी मिलती है जो आप भेजना चुनते हैं।
 2. जानकारी का उपयोग कैसे होता है
-
 ऐप की सुविधाएँ उपलब्ध कराने के लिए, जहाँ संभव हो वहाँ पूरी तरह ऑफ़लाइन।
-
 आपके चालू किए गए स्थानीय रिमाइंडर और टाइमर की सूचनाएँ निर्धारित करने के लिए।
-
 विज्ञापन दिखाने, उनके दिखाए जाने की आवृत्ति सीमित करने, इनामों की पुष्टि करने और समेकित रूप में विज्ञापनों का प्रदर्शन मापने के लिए।
-
 सहमति से जुड़े आपके विकल्पों का सम्मान करने और कानून के अनुसार उन्हें दर्ज करने के लिए।
-
 3. विज्ञापन और तीसरे पक्ष की सेवाएँ
-
-ऐप में तीसरे पक्ष के नीचे दिए गए सॉफ़्टवेयर डेवलपमेंट किट (SDK) शामिल हैं। इनके प्रदाता अपने स्तर पर किए जाने वाले डेटा संसाधन के लिए स्वतंत्र डेटा नियंत्रक के रूप में काम करते हैं।
-
+Scholara नीचे बताए गए विज्ञापन टूल, Apple के फ़्रेमवर्क और मॉडल की फ़ाइलें उपलब्ध कराने वाली होस्टिंग सेवा का उपयोग करता है। विज्ञापन प्रदाता अपने उद्देश्यों के लिए जो डेटा प्रोसेस करते हैं, उसके लिए वे स्वतंत्र डेटा नियंत्रक हैं।
 Unity LevelPlay की मध्यस्थता सेवा (Unity / ironSource) अलग-अलग स्क्रीन के बीच दिखने वाले विज्ञापन, इनाम वाले विज्ञापन और बैनर विज्ञापन दिखाती है और खंड 1.5 में वर्णित डेटा एकत्र करती है। नीति: https://unity.com/legal/privacy-policy
-
 UnityAds अडैप्टर (Unity Technologies) LevelPlay के भीतर एक विज्ञापन नेटवर्क से जोड़ता है। नीति: https://unity.com/legal/privacy-policy
-
 Google Mobile Ads (AdMob) अडैप्टर और Google User Messaging Platform (UMP), iOS संस्करण में विज्ञापन दिखाने और यूरोपीय आर्थिक क्षेत्र (EEA) तथा यूनाइटेड किंगडम (UK) का सहमति फ़ॉर्म प्रस्तुत करने के लिए इस्तेमाल होते हैं। नीति: https://policies.google.com/privacy
-
 Apple SKAdNetwork / AdServices (iOS) गोपनीयता बनाए रखते हुए समेकित रूप में यह आकलन करता है कि कौन-से परिणाम किन विज्ञापनों से आए। किसी एक उपयोगकर्ता के स्तर का डेटा हमारे साथ साझा नहीं किया जाता।
-
-[MODEL HOST] डिवाइस पर चलने वाले AI मॉडल की फ़ाइल डाउनलोड के लिए उपलब्ध कराता है। नीति: [LINK]
-
+मॉडल की फ़ाइलें Hugging Face पर होस्ट की जाती हैं। डाउनलोड अनुरोधों को संभालने की जानकारी उसकी गोपनीयता नीति में दी गई है। https://huggingface.co/privacy
+Qwen ने Qwen2-VL-2B-Instruct को Apache License 2.0 के तहत जारी किया है। Copyright 2024 Alibaba Cloud. https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct/blob/main/LICENSE
 विज्ञापन साझेदार अपने वितरण नेटवर्क के साथ डेटा साझा कर सकते हैं। इनकी वर्तमान सूची Unity के गोपनीयता दस्तावेज़ों में उपलब्ध है। हम विश्लेषण या क्रैश की रिपोर्टिंग के लिए ऐसे बाहरी SDK शामिल नहीं करते जो उपयोगकर्ताओं की प्रोफ़ाइल बनाते हों।
-
 4. सहमति और आपके विकल्प
-
+पहली बार Scholara खोलने पर आप इस नीति को स्वीकार करने से पहले पढ़ सकते हैं। विज्ञापन के लिए सहमति और iOS में ट्रैकिंग की अनुमति अलग-अलग विकल्प हैं।
 EEA / UK / स्विट्ज़रलैंड: वैयक्तिकृत विज्ञापन दिखाने से पहले Google UMP का सहमति फ़ॉर्म दिखाया जाता है। आप सेटिंग्स → गोपनीयता विकल्प में जाकर किसी भी समय सहमति वापस ले सकते हैं या बदल सकते हैं।
-
 iOS: ट्रैकिंग के लिए App Tracking Transparency के संदेश के ज़रिए आपकी अनुमति आवश्यक है। यदि आप अनुमति नहीं देते हैं, तो केवल संदर्भ के आधार पर विज्ञापन दिखाए जाते हैं।
-
 Android: सिस्टम सेटिंग्स में आप विज्ञापनों का वैयक्तिकरण बंद कर सकते हैं और अपना विज्ञापन आईडी रीसेट कर सकते हैं।
-
 इनाम वाले विज्ञापन देखना हमेशा वैकल्पिक है। मुख्य सुविधाओं का उपयोग करने के लिए कभी विज्ञापन देखना आवश्यक नहीं होता।
-
 आप ऐप या सिस्टम सेटिंग्स में सूचनाएँ बंद कर सकते हैं।
-
 5. बच्चे
-
 ऐप 13 वर्ष और उससे अधिक आयु के विद्यार्थियों तथा सामान्य उपयोगकर्ताओं के लिए है। यह 13 वर्ष से कम आयु के बच्चों के लिए नहीं बनाया गया है और हम जानबूझकर उनसे व्यक्तिगत जानकारी एकत्र नहीं करते। यदि आपको लगता है कि 13 वर्ष से कम आयु के किसी बच्चे ने व्यक्तिगत जानकारी दी है (उदाहरण के लिए किसी विज्ञापन साझेदार के माध्यम से), तो हमसे संपर्क करें। हम उसे हटाने में सहायता करेंगे।
-
 6. डेटा रखना और हटाना
-
 आपकी सामग्री डिवाइस पर तब तक रहती है जब तक आप उसे ऐप में हटा नहीं देते या ऐप अनइंस्टॉल नहीं कर देते। अनइंस्टॉल करने पर सभी स्थानीय डेटा हट जाते हैं, जिनमें इंस्टॉलेशन पहचानकर्ता, सहमति के रिकॉर्ड और डाउनलोड किया गया AI मॉडल शामिल हैं। हमारे सर्वरों पर कोई प्रति नहीं होती, इसलिए हम दूर से आपकी सामग्री प्राप्त, पुनर्स्थापित या हटा नहीं सकते। कृपया उसे अपने डिवाइस से प्रबंधित करें। विज्ञापन साझेदार अपनी नीतियों के अनुसार डेटा रखते हैं।
-
 7. आपके कानूनी अधिकार
-
 GDPR (EEA/UK): डेटा तक पहुँच, सुधार, मिटाने, संसाधन सीमित करने, डेटा पोर्टेबिलिटी, आपत्ति जताने और सहमति वापस लेने के अधिकार। चूँकि सामग्री कभी आपके डिवाइस से बाहर नहीं जाती, आप अधिकांश अधिकारों का उपयोग सीधे ऐप में कर सकते हैं। विज्ञापन साझेदारों के पास मौजूद डेटा के मामले में हम आपका अनुरोध सही पक्ष तक पहुँचाने में मदद करेंगे।
-
 CCPA/CPRA (कैलिफ़ोर्निया): जानकारी पाने और डेटा हटवाने का अधिकार तथा उसकी “बिक्री” या उसे “साझा करने” से इनकार करने का अधिकार। हम व्यक्तिगत जानकारी नहीं बेचते। विज्ञापन प्लेटफ़ॉर्म को विज्ञापन पहचानकर्ता देना “साझा करना” माना जा सकता है। आप खंड 4 में दिए विकल्पों के ज़रिए इससे इनकार कर सकते हैं।
-
-हम अनुरोधों का जवाब निःशुल्क देते हैं, आम तौर पर एक महीने के भीतर। संपर्क: [EMAIL]।
-
+हम अनुरोधों का जवाब निःशुल्क देते हैं, आम तौर पर एक महीने के भीतर। संपर्क: chateengamedev@gmail.com।
 8. अंतरराष्ट्रीय स्थानांतरण
-
 आपकी सामग्री केवल आपके डिवाइस पर संसाधित की जाती है। विज्ञापन साझेदार और मॉडल होस्ट अपनी गोपनीयता नीतियों में बताए गए सुरक्षा उपायों (जैसे मानक संविदात्मक खंडों) के तहत संयुक्त राज्य अमेरिका या अन्य देशों में तकनीकी डेटा संसाधित कर सकते हैं।
-
 9. सुरक्षा
-
 सामग्री ऐप के अलग-थलग, निजी स्टोरेज में रखी जाती है। नेटवर्क पर डेटा भेजने या प्राप्त करने के लिए (मॉडल डाउनलोड, विज्ञापन, सहमति फ़ॉर्म) TLS का उपयोग होता है। हमारे पास ऐसे कोई पासवर्ड या खाते नहीं हैं जिनकी सुरक्षा भंग हो सकती हो।
-
 10. इस नीति में बदलाव
-
 हम इस नीति को अपडेट कर सकते हैं। नया संस्करण अपडेट की तारीख के साथ इसी पृष्ठ पर प्रकाशित किया जाएगा। महत्वपूर्ण बदलावों को ऐप में प्रमुखता से दिखाया जाएगा। बदलावों के बाद ऐप का उपयोग जारी रखने का अर्थ है कि आप उन्हें स्वीकार करते हैं।
-
 11. संपर्क
-
-[chetin] · [36001 / iraq] · [CHATEENGAMEDEV@gmail.com] · [https://github.com/cxm6/Scholara-privacy-policy]
-
+chetin · 36001, Iraq · chateengamedev@gmail.com · https://github.com/cxm6/Scholara-privacy-policy/blob/main/privacy-policy
 विज्ञापनों से जुड़ी गोपनीयता के मामलों में आप https://unity.com/legal/privacy-policy के ज़रिए Unity से भी संपर्क कर सकते हैं।
-
 Korean · 한국어
-
 Scholara 개인정보 처리방침
-
-최종 업데이트: 2026년 11월 28일
-
-Scholara(이하 ‘앱’)는 [chetin]이 운영하는 Android 및 iOS용 모바일 학습 도우미입니다. 이 방침은 앱 이용 시 어떤 정보가 처리되는지, 해당 정보가 어떻게 사용되는지, 이용자에게 어떤 선택권이 있는지를 설명합니다.
-
+최종 업데이트: 2026년 12월 7일
+Scholara(이하 ‘앱’)는 chetin이 운영하는 Android 및 iOS용 모바일 학습 도우미입니다. 이 방침은 앱 이용 시 어떤 정보가 처리되는지, 해당 정보가 어떻게 사용되는지, 이용자에게 어떤 선택권이 있는지를 설명합니다.
 주요 내용
-
 학습 자료는 이용자의 기기에 보관됩니다. 노트, 암기 카드, 채팅, PDF 파일, 사진은 기기에서 저장·처리됩니다. 당사는 이용자의 콘텐츠를 수신하는 서버를 운영하지 않습니다.
-
 AI 튜터는 휴대전화에서 작동합니다. 기기 내 모델이 질문과 사진을 분석하며, 이 자료는 당사나 외부 클라우드 AI 서비스에 업로드되지 않습니다.
-
 계정이 없습니다. 이름, 이메일 주소 또는 결제 정보를 요청하지 않습니다.
-
 광고 덕분에 앱을 무료로 제공할 수 있습니다. 당사는 Unity LevelPlay의 광고 중개 서비스를 이용합니다. 광고 파트너는 제3항에 설명된 바와 같이 기기와 광고 상호작용에 관한 제한된 데이터를 받습니다. 맞춤형 광고는 이용자가 동의한 경우에만 표시됩니다.
-
 앱의 ‘설정 → 개인정보 보호 옵션’에서 언제든지 선택 사항을 확인하고 변경할 수 있습니다.
-
 1. 처리하는 정보
-
 1.1 이용자가 만드는 콘텐츠(기기 내에서만 처리). 노트, 공식 정리표, 암기 카드, 퀴즈 및 도전 과제 결과, 기기 내 AI와 나눈 대화, 가져온 PDF 파일, 스캔한 숙제 이미지, 학습 타이머 및 진도 기록은 기기에 있는 앱의 전용 저장 공간에 보관되며 당사로 전송되지 않습니다.
-
 1.2 사진 및 문서. 카메라와 사진 보관함에 대한 접근 권한은 이용자가 선택한 숙제 페이지를 가져오는 데만 사용합니다. 기기 내 머신러닝 모델이 텍스트를 추출하고 해설을 생성합니다. 이미지와 추출된 텍스트는 기기 밖으로 전송되지 않습니다.
-
-1.3 AI 모델 다운로드. AI 기능을 활성화하기 위해 앱은 [MODEL HOST, 예: ‘당사의 호스팅 제공업체 / Hugging Face’]에서 머신러닝 모델을 한 번 다운로드합니다. 다운로드 중에 호스팅 제공업체는 일반적인 기술 로그(IP 주소, 기기 및 운영체제 유형, 타임스탬프)를 처리합니다. 이 로그에는 이용자 콘텐츠가 포함되지 않습니다.
-
+1.3 AI 모델 다운로드. AI 튜터 모델을 다운로드하기로 선택하면 Scholara가 Hugging Face에서 Qwen2-VL-2B-Instruct를 내려받습니다. 다운로드한 모델은 기기에서 실행되며 오프라인에서도 작동합니다. 파일을 전송하기 위해 Hugging Face는 IP 주소, 기기 및 운영체제 정보, 다운로드 시각을 처리할 수 있습니다. 숙제에 관한 질문, 사진, 튜터의 답변은 기기에만 저장됩니다.
 1.4 당사가 생성하는 식별자. 설치할 때마다 임의의 식별자가 기기에서 생성·저장됩니다. 이 식별자는 이름, 이메일 또는 콘텐츠와 연결되지 않습니다. 광고 중개 업무와 보상형 광고 시청 완료 여부를 확인하는 데 사용합니다.
-
 1.5 광고 SDK가 수집하는 정보. 기기 모델, 운영체제 버전, IP 주소(대략적인 위치 추정에 사용), 광고 식별자(Android의 Google 광고 ID, iOS의 경우 앱 추적 투명성 기능을 통해 이용자가 권한을 허용한 경우에만 Apple IDFA), 광고 상호작용(노출, 클릭, 보상) 및 진단 데이터가 포함됩니다. 제3항을 참조하세요.
-
 1.6 동의 및 설정 데이터. 앱이 이용자의 선택을 따를 수 있도록 개인정보 보호 관련 선택 사항(예: GDPR 동의 상태, 추적 권한)을 기기에 저장합니다.
-
-당사는 이름, 이메일 주소, 전화번호, 결제 데이터, 정확한 GPS 위치, 연락처 또는 건강 데이터를 수집하지 않습니다.
-
+학습 기능을 이용하기 위해 이름, 이메일 주소, 전화번호 또는 결제 정보를 제공할 필요는 없습니다. 앱은 정확한 GPS 위치, 연락처 목록 또는 건강 데이터를 수집하지 않습니다. 이메일로 문의하시면 답변을 드리기 위해 발신 이메일 주소와 직접 보내신 내용을 받습니다.
 2. 정보의 이용 목적
-
 가능한 경우 완전히 오프라인으로 앱 기능을 제공합니다.
-
 이용자가 활성화한 기기 내 미리 알림과 타이머 알림을 예약합니다.
-
 광고를 표시하고, 노출 빈도를 제한하며, 보상을 검증하고, 광고 성과를 집계하여 측정합니다.
-
 이용자의 동의 여부에 관한 선택을 존중하고 법에서 요구하는 바에 따라 기록합니다.
-
 3. 광고 및 제3자 서비스
-
-앱에는 아래의 제3자 소프트웨어 개발 키트(SDK)가 통합되어 있습니다. 각 제공업체는 자체적인 데이터 처리에 대해 독립적인 개인정보처리자 역할을 합니다.
-
+Scholara는 아래의 광고 도구, Apple 프레임워크 및 모델 파일 호스팅 서비스를 이용합니다. 광고 제공업체는 자체 목적을 위해 처리하는 데이터에 대해 독립적인 개인정보처리자로서 책임을 집니다.
 Unity LevelPlay 광고 중개 서비스(Unity / ironSource)는 전면 광고, 보상형 광고 및 배너 광고를 제공하며 1.5에 설명된 데이터를 수집합니다. 처리방침: https://unity.com/legal/privacy-policy
-
 UnityAds 어댑터(Unity Technologies)는 LevelPlay 내 광고 네트워크를 연결합니다. 처리방침: https://unity.com/legal/privacy-policy
-
 Google Mobile Ads(AdMob) 어댑터와 Google User Messaging Platform(UMP)은 iOS 버전에서 광고를 제공하고 유럽경제지역(EEA) 및 영국용 동의 양식을 표시하는 데 사용됩니다. 처리방침: https://policies.google.com/privacy
-
 Apple SKAdNetwork / AdServices(iOS)는 개인정보를 보호하면서 광고 성과를 집계하여 어느 광고에서 비롯된 것인지 측정합니다. 당사에 개별 이용자 단위의 데이터가 제공되지는 않습니다.
-
-[MODEL HOST]는 기기에서 작동하는 AI 모델 파일을 다운로드할 수 있도록 호스팅합니다. 처리방침: [LINK]
-
+Hugging Face는 모델 파일을 호스팅합니다. 다운로드 요청을 처리하는 방식은 Hugging Face의 개인정보 처리방침에서 확인할 수 있습니다. https://huggingface.co/privacy
+Qwen은 Apache 라이선스 2.0에 따라 Qwen2-VL-2B-Instruct를 배포합니다. Copyright 2024 Alibaba Cloud. https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct/blob/main/LICENSE
 광고 파트너는 자체 하위 광고 네트워크와 데이터를 공유할 수 있습니다. 최신 목록은 Unity의 개인정보 보호 관련 문서에서 확인할 수 있습니다. 당사는 이용자 프로필을 작성하는 제3자 분석 SDK나 비정상 종료 보고 SDK를 통합하지 않습니다.
-
 4. 동의와 이용자의 선택
-
+Scholara를 처음 열면 이 방침을 읽은 뒤 동의할 수 있습니다. 광고에 대한 동의와 iOS 추적 허용 여부는 각각 따로 선택합니다.
 유럽경제지역 / 영국 / 스위스: 맞춤형 광고를 표시하기 전에 Google UMP 동의 양식이 표시됩니다. ‘설정 → 개인정보 보호 옵션’에서 언제든지 동의를 철회하거나 변경할 수 있습니다.
-
 iOS: 추적하려면 앱 추적 투명성(App Tracking Transparency) 안내창을 통해 이용자의 허가를 받아야 합니다. 거부하면 문맥 기반 광고만 제공됩니다.
-
 Android: 시스템 설정에서 광고 개인 최적화를 해제하고 광고 ID를 재설정할 수 있습니다.
-
 보상형 광고 시청은 언제나 선택 사항이며, 핵심 기능을 사용하기 위해 광고를 시청할 필요는 없습니다.
-
 알림은 앱 또는 시스템 설정에서 끌 수 있습니다.
-
 5. 아동
-
 앱은 만 13세 이상의 학생과 일반 이용자를 대상으로 합니다. 만 13세 미만의 아동을 대상으로 하지 않으며, 이들의 개인정보임을 알면서 수집하지 않습니다. 만 13세 미만의 아동이 광고 파트너 등을 통해 개인정보를 제공했다고 생각되면 당사에 연락해 주세요. 삭제를 도와드리겠습니다.
-
 6. 데이터 보관 및 삭제
-
 콘텐츠는 이용자가 앱 내에서 삭제하거나 앱을 제거할 때까지 기기에 남아 있습니다. 앱을 제거하면 설치 식별자, 동의 기록, 다운로드한 AI 모델을 포함한 모든 로컬 데이터가 삭제됩니다. 당사 서버에는 사본이 없으므로 콘텐츠를 원격으로 불러오거나 복원하거나 삭제할 수 없습니다. 기기에서 직접 관리해 주세요. 광고 파트너는 각자의 방침에 따라 데이터를 보관합니다.
-
 7. 이용자의 법적 권리
-
 GDPR(유럽경제지역/영국): 열람, 정정, 삭제, 처리 제한, 데이터 이동, 처리에 대한 이의 제기 및 동의 철회 권리가 있습니다. 콘텐츠가 기기 밖으로 나가지 않으므로 대부분의 권리는 앱에서 직접 행사할 수 있습니다. 광고 파트너가 보유한 데이터에 대해서는 해당 파트너에게 요청을 전달할 수 있도록 도와드립니다.
-
 CCPA/CPRA(캘리포니아): 개인정보에 대해 알 권리와 삭제를 요청할 권리 및 ‘판매’ 또는 ‘공유’를 거부할 권리가 있습니다. 당사는 개인정보를 판매하지 않습니다. 광고 플랫폼에 광고 식별자를 제공하는 행위는 ‘공유’에 해당할 수 있습니다. 제4항의 옵션을 통해 이를 거부할 수 있습니다.
-
-요청에는 무료로 답변하며, 일반적으로 한 달 이내에 답변합니다. 문의: [EMAIL].
-
+요청에는 무료로 답변하며, 일반적으로 한 달 이내에 답변합니다. 문의: chateengamedev@gmail.com.
 8. 국외 이전
-
 콘텐츠는 이용자의 기기에서만 처리됩니다. 광고 파트너와 모델 호스팅 제공업체는 각자의 개인정보 처리방침에 명시한 보호 조치(예: 표준계약조항)에 따라 미국 또는 기타 국가에서 기술 데이터를 처리할 수 있습니다.
-
 9. 보안
-
 콘텐츠는 다른 영역과 격리된 앱의 전용 저장 공간에 보관됩니다. 네트워크 전송(모델 다운로드, 광고, 동의 양식)에는 TLS를 사용합니다. 당사 측에는 침해 대상이 될 수 있는 비밀번호나 계정이 없습니다.
-
 10. 본 방침의 변경
-
 당사는 이 방침을 업데이트할 수 있습니다. 새 버전은 변경된 날짜와 함께 이 페이지에 게시하며, 중요한 변경 사항은 앱에서 눈에 띄게 안내합니다. 변경 후에도 앱을 계속 사용하면 변경 사항에 동의한 것으로 간주합니다.
-
 11. 문의
-
-[chetin] · [36001 / iraq] · [CHATEENGAMEDEV@gmail.com] · [https://github.com/cxm6/Scholara-privacy-policy]
-
+chetin · 36001, Iraq · chateengamedev@gmail.com · https://github.com/cxm6/Scholara-privacy-policy/blob/main/privacy-policy
 광고 관련 개인정보 보호 문제는 https://unity.com/legal/privacy-policy 에서 Unity에 직접 문의할 수도 있습니다.
-
-
-
